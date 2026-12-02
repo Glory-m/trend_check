@@ -6,22 +6,22 @@
  },
  "anthropic_news": {
   "first_run_at": "2026-10-19T06:33:13Z",
-  "last_ok_at": "2026-12-01T09:57:33Z",
+  "last_ok_at": "2026-12-02T16:49:47Z",
   "last_parsed": 19
  },
  "anthropics_org_repos": {
   "first_run_at": "2026-10-19T06:33:13Z",
-  "last_ok_at": "2026-12-01T09:57:33Z",
+  "last_ok_at": "2026-12-02T16:49:47Z",
   "last_parsed": 30
  },
  "apps_release_notes": {
   "first_run_at": "2026-10-19T06:33:13Z",
-  "last_ok_at": "2026-12-01T09:57:33Z",
-  "last_parsed": 115
+  "last_ok_at": "2026-12-02T16:49:47Z",
+  "last_parsed": 117
  },
  "platform_release_notes": {
   "first_run_at": "2026-10-19T06:33:13Z",
-  "last_ok_at": "2026-12-01T09:57:33Z",
-  "last_parsed": 376
+  "last_ok_at": "2026-12-02T16:49:47Z",
+  "last_parsed": 372
  }
 }

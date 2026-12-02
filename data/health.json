@@ -1,16 +1,6 @@
 {
  "errors": [
   {
-   "at": "2026-11-17T03:56:01Z",
-   "step": "search",
-   "message": "결과 1000개 초과 쿼리 — 별 순 상위만 사용, 조건 세분화 검토: topic:claude-code/active(1097)"
-  },
-  {
-   "at": "2026-11-17T03:56:01Z",
-   "step": "official_engineering",
-   "message": "RuntimeError: https://www.anthropic.com/engineering 구조 변경 — 글 링크를 찾지 못함"
-  },
-  {
    "at": "2026-11-18T02:55:21Z",
    "step": "search",
    "message": "결과 1000개 초과 쿼리 — 별 순 상위만 사용, 조건 세분화 검토: topic:claude-code/active(1090)"
@@ -149,50 +139,60 @@
    "at": "2026-12-01T09:57:33Z",
    "step": "official_engineering",
    "message": "RuntimeError: https://www.anthropic.com/engineering 구조 변경 — 글 링크를 찾지 못함"
+  },
+  {
+   "at": "2026-12-02T16:49:47Z",
+   "step": "search",
+   "message": "결과 1000개 초과 쿼리 — 별 순 상위만 사용, 조건 세분화 검토: topic:claude-code/active(1179)"
+  },
+  {
+   "at": "2026-12-02T16:49:47Z",
+   "step": "official_engineering",
+   "message": "RuntimeError: https://www.anthropic.com/engineering 구조 변경 — 글 링크를 찾지 못함"
   }
  ],
- "last_run_at": "2026-12-01T09:57:33Z",
+ "last_run_at": "2026-12-02T16:49:47Z",
  "status": "partial",
  "steps": {
   "claude_code": {
    "status": "ok",
-   "detail": "versions=583 new_items=268 bootstrap=False latest=2.1.333",
-   "seconds": 2.3
+   "detail": "versions=584 new_items=283 bootstrap=False latest=2.1.334",
+   "seconds": 2.5
   },
   "watchlist": {
    "status": "ok",
    "detail": "repos=13 failed=0",
-   "seconds": 7.2
+   "seconds": 9.5
   },
   "search": {
    "status": "ok",
-   "detail": "queries=14 repos=1352",
-   "seconds": 123.5
+   "detail": "queries=14 repos=1364",
+   "seconds": 160.1
   },
   "trending": {
    "status": "ok",
    "detail": "relevant=16",
-   "seconds": 0.1
+   "seconds": 3.4
   },
   "hn": {
    "status": "ok",
-   "detail": "new_mentions=5",
-   "seconds": 1.7
+   "detail": "new_mentions=1",
+   "seconds": 2.4
   },
   "official_platform_notes": {
    "status": "ok",
-   "detail": "parsed=376 new_items=10 bootstrap=False",
-   "seconds": 0.3
+   "detail": "parsed=372 new_items=6 bootstrap=False",
+   "seconds": 0.4
   },
   "official_apps_notes": {
    "status": "ok",
-   "detail": "parsed=115 new_items=1 bootstrap=False",
-   "seconds": 0.4
+   "detail": "parsed=117 new_items=2 bootstrap=False",
+   "seconds": 0.5
   },
   "official_news": {
    "status": "ok",
    "detail": "parsed=19 new_items=0 bootstrap=False",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "official_engineering": {
    "status": "fail",
@@ -202,36 +202,36 @@
   "official_org_repos": {
    "status": "ok",
    "detail": "repos=30 new_items=0 bootstrap=False",
-   "seconds": 0.6
+   "seconds": 1.0
   },
   "candidates": {
    "status": "ok",
-   "detail": "found=1373 tracked=150 entered=2 new_items=2",
+   "detail": "found=1384 tracked=150 entered=3 new_items=3",
    "seconds": 0.2
   },
   "bench_terminal": {
    "status": "ok",
    "detail": "files=20 fetched=0 new=0 models=13 bootstrap=False",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "bench_epoch": {
    "status": "ok",
-   "detail": "sets=3 missing=0 bytes=2354323",
-   "seconds": 0.1
+   "detail": "sets=3 missing=0 bytes=2359105",
+   "seconds": 0.3
   },
   "analyze": {
    "status": "ok",
-   "detail": "repos=138 history_days=44 surges=7 warnings=0 promote=5 demote=0",
+   "detail": "repos=135 history_days=45 surges=5 warnings=0 promote=4 demote=0",
    "seconds": 0.0
   },
   "audit": {
    "status": "ok",
-   "detail": "targets=43 audited=23 failed=0 pending=7",
-   "seconds": 60.4
+   "detail": "targets=43 audited=24 failed=0 pending=5",
+   "seconds": 90.1
   },
   "classify": {
    "status": "ok",
-   "detail": "reclassified_items=297 files=1",
+   "detail": "reclassified_items=304 files=1",
    "seconds": 0.4
   },
   "translate": {
@@ -240,37 +240,37 @@
    "seconds": 0.0
   }
  },
- "new_items": 297,
+ "new_items": 304,
  "authenticated": true,
  "rate_limit": {
   "core": {
-   "remaining": 4961,
-   "reset": 1796122654,
+   "remaining": 4960,
+   "reset": 1796233787,
    "limit": 5000
   },
   "search": {
-   "remaining": 18,
-   "reset": 1796119184,
+   "remaining": 25,
+   "reset": 1796230385,
    "limit": 30
   },
   "graphql": {
    "remaining": 5000,
-   "reset": 1796122653,
+   "reset": 1796233787,
    "limit": 5000
   }
  },
- "http_calls": 494,
+ "http_calls": 495,
  "warnings": [
   {
-   "at": "2026-12-01T09:57:33Z",
+   "at": "2026-12-02T16:49:47Z",
    "step": "search",
-   "message": "결과 1000개 초과 쿼리 — 별 순 상위만 사용, 조건 세분화 검토: topic:claude-code/active(1142)"
+   "message": "결과 1000개 초과 쿼리 — 별 순 상위만 사용, 조건 세분화 검토: topic:claude-code/active(1179)"
   },
   {
-   "at": "2026-12-01T09:57:33Z",
+   "at": "2026-12-02T16:49:47Z",
    "step": "official_engineering",
    "message": "RuntimeError: https://www.anthropic.com/engineering 구조 변경 — 글 링크를 찾지 못함"
   }
  ],
- "last_success_at": "2026-12-01T09:57:33Z"
+ "last_success_at": "2026-12-02T16:49:47Z"
 }
