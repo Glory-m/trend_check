@@ -18,7 +18,7 @@
    "checked_files": 40
   },
   "DeadInternetStudios/100x-engineer-skill": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 28,
    "script_files": 49,
    "hook_configs": [],
@@ -27,16 +27,14 @@
     "network": [],
     "credentials": [
      "plugins/100x/skills/100x-overnight/SKILL.md",
-     "plugins/100x/skills/100x/SKILL.md",
-     "skills/100x-overnight/SKILL.md",
-     "skills/100x/SKILL.md",
-     "standalone/prove-it/SKILL.md"
+     "plugins/100x/skills/100x/SKILL.md"
     ],
     "shell": [],
     "injection": []
    },
    "tree_truncated": false,
-   "checked_files": 28
+   "checked_files": 16,
+   "budget_exhausted": true
   },
   "DietrichGebert/ponytail": {
    "audited_at": "2026-11-30T02:44:17Z",
@@ -62,7 +60,7 @@
    "checked_files": 13
   },
   "EL4CTEO/fast-anything": {
-   "audited_at": "2026-12-03T21:00:19Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 1,
    "script_files": 0,
    "hook_configs": [],
@@ -109,7 +107,7 @@
    "checked_files": 9
   },
   "Gathin23/cleanyourtv": {
-   "audited_at": "2026-12-02T16:49:47Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -221,7 +219,7 @@
    "checked_files": 28
   },
   "JuneYaooo/rea-video": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 1,
    "script_files": 0,
    "hook_configs": [],
@@ -240,7 +238,7 @@
    "checked_files": 1
   },
   "Leonxlnx/taste-skill": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 1,
    "script_files": 153,
    "hook_configs": [],
@@ -259,7 +257,7 @@
    "checked_files": 1
   },
   "NousResearch/hermes-agent": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 185,
    "script_files": 236,
    "hook_configs": [],
@@ -303,7 +301,9 @@
      "optional-skills/creative/concept-diagrams/SKILL.md",
      "optional-skills/creative/design-md/SKILL.md",
      "optional-skills/creative/draw-your-font/SKILL.md",
+     "optional-skills/creative/excalidraw/SKILL.md",
      "optional-skills/creative/heartmula/SKILL.md",
+     "optional-skills/creative/hyperframes/SKILL.md",
      "optional-skills/creative/kanban-video-orchestrator/SKILL.md",
      "optional-skills/creative/meme-generation/SKILL.md",
      "optional-skills/creative/pixel-art/SKILL.md",
@@ -319,10 +319,10 @@
     ]
    },
    "tree_truncated": false,
-   "checked_files": 36
+   "checked_files": 40
   },
   "Panniantong/Agent-Reach": {
-   "audited_at": "2026-12-03T21:00:19Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 1,
    "script_files": 0,
    "hook_configs": [],
@@ -337,6 +337,36 @@
    },
    "tree_truncated": false,
    "checked_files": 1
+  },
+  "TauricResearch/TradingAgents": {
+   "audited_at": "2026-12-05T02:55:31Z",
+   "skill_files": 16,
+   "script_files": 0,
+   "hook_configs": [],
+   "mcp_configs": [],
+   "flags": {
+    "network": [],
+    "credentials": [],
+    "shell": [],
+    "injection": []
+   },
+   "tree_truncated": false,
+   "checked_files": 16
+  },
+  "VoltAgent/awesome-design-md": {
+   "audited_at": "2026-12-05T02:55:31Z",
+   "skill_files": 0,
+   "script_files": 0,
+   "hook_configs": [],
+   "mcp_configs": [],
+   "flags": {
+    "network": [],
+    "credentials": [],
+    "shell": [],
+    "injection": []
+   },
+   "tree_truncated": false,
+   "checked_files": 0
   },
   "addyosmani/agent-skills": {
    "audited_at": "2026-12-03T21:00:19Z",
@@ -437,7 +467,7 @@
    "checked_files": 40
   },
   "anthropics/claude-code": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [
@@ -460,7 +490,7 @@
    "checked_files": 0
   },
   "anthropics/claude-code-action": {
-   "audited_at": "2026-12-03T21:00:19Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [
@@ -479,7 +509,7 @@
    "checked_files": 0
   },
   "anthropics/claude-plugins-official": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 62,
    "script_files": 27,
    "hook_configs": [
@@ -555,7 +585,7 @@
    "checked_files": 40
   },
   "anthropics/skills": {
-   "audited_at": "2026-12-03T21:00:19Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 20,
    "script_files": 80,
    "hook_configs": [],
@@ -588,34 +618,8 @@
    "checked_files": 20
   },
   "bookwjitchieni1986/blender-ai-mcp-addon": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "error": "HttpError"
-  },
-  "career-ops-hq/career-ops": {
-   "audited_at": "2026-12-04T10:40:24Z",
-   "skill_files": 16,
-   "script_files": 15,
-   "hook_configs": [
-    "hooks/hooks.json"
-   ],
-   "mcp_configs": [],
-   "flags": {
-    "network": [],
-    "credentials": [],
-    "shell": [
-     "modes/upskill.md",
-     "plugins/h1b-sponsor/skill.md"
-    ],
-    "injection": [
-     ".agents/skills/career-ops/SKILL.md",
-     "antigravity-directory/skills/career-ops/SKILL.md",
-     "claude-directory/skills/career-ops/SKILL.md",
-     "cursor-directory/skills/career-ops/SKILL.md",
-     "openai-directory/skills/career-ops/SKILL.md"
-    ]
-   },
-   "tree_truncated": false,
-   "checked_files": 16
   },
   "cursor/plugins": {
    "audited_at": "2026-12-02T16:49:47Z",
@@ -663,7 +667,7 @@
    "checked_files": 40
   },
   "erkamyaman/rust-anything": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 3,
    "script_files": 0,
    "hook_configs": [],
@@ -685,7 +689,7 @@
    "checked_files": 3
   },
   "ersinkoc/phonebox": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -700,9 +704,9 @@
    "checked_files": 0
   },
   "garrytan/gstack": {
-   "audited_at": "2026-12-04T10:40:24Z",
-   "skill_files": 77,
-   "script_files": 480,
+   "audited_at": "2026-12-05T02:55:31Z",
+   "skill_files": 78,
+   "script_files": 483,
    "hook_configs": [
     "plugins/gstack/hooks/hooks.json"
    ],
@@ -733,7 +737,7 @@
      "canary/SKILL.md",
      "captain/SKILL.md",
      "capy/skill/gstack/SKILL.md",
-     "context-save/SKILL.md",
+     "ci-audit/SKILL.md",
      "design-consultation/SKILL.md",
      "design-review/SKILL.md",
      "design-shotgun/SKILL.md",
@@ -741,8 +745,7 @@
      "digital-twin/SKILL.md",
      "document-generate/SKILL.md",
      "document-release/SKILL.md",
-     "health/SKILL.md",
-     "modernize/SKILL.md"
+     "health/SKILL.md"
     ],
     "shell": [
      "SKILL.md",
@@ -755,6 +758,7 @@
      "captain/SKILL.md",
      "capy/skill/gstack/SKILL.md",
      "careful/SKILL.md",
+     "ci-audit/SKILL.md",
      "codex/SKILL.md",
      "context-restore/SKILL.md",
      "context-save/SKILL.md",
@@ -763,8 +767,7 @@
      "design-motion/SKILL.md",
      "design-review/SKILL.md",
      "design-shotgun/SKILL.md",
-     "devex-review/SKILL.md",
-     "diagram/SKILL.md"
+     "devex-review/SKILL.md"
     ],
     "injection": [
      "benchmark-models/SKILL.md",
@@ -777,7 +780,7 @@
    "checked_files": 40
   },
   "gary23w/f-ck_data_brokers": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -792,7 +795,7 @@
    "checked_files": 0
   },
   "hesreallyhim/awesome-claude-code": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -805,32 +808,6 @@
    },
    "tree_truncated": false,
    "checked_files": 0
-  },
-  "heygen-com/hyperframes": {
-   "audited_at": "2026-12-04T10:40:24Z",
-   "skill_files": 29,
-   "script_files": 205,
-   "hook_configs": [
-    ".claude/settings.json"
-   ],
-   "mcp_configs": [],
-   "flags": {
-    "network": [],
-    "credentials": [],
-    "shell": [
-     ".agents/skills/changelog-video/SKILL.md",
-     ".agents/skills/motion-doctrine/SKILL.md",
-     ".claude/skills/changelog-video/SKILL.md",
-     ".claude/skills/motion-doctrine/SKILL.md",
-     "registry/blocks/canopy-part-title/SKILL.md",
-     "registry/blocks/code-slice-hero/SKILL.md",
-     "registry/blocks/cuboid-carousel/SKILL.md"
-    ],
-    "injection": []
-   },
-   "tree_truncated": false,
-   "checked_files": 15,
-   "budget_exhausted": true
   },
   "lemomo-ai/lemo-opuscar": {
    "audited_at": "2026-11-28T03:20:21Z",
@@ -848,7 +825,7 @@
    "checked_files": 2
   },
   "mattpocock/skills": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 42,
    "script_files": 3,
    "hook_configs": [],
@@ -896,7 +873,7 @@
    "checked_files": 0
   },
   "modelcontextprotocol/servers": {
-   "audited_at": "2026-12-01T09:57:33Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 11,
    "script_files": 0,
    "hook_configs": [
@@ -937,7 +914,7 @@
    "checked_files": 11
   },
   "morluto/rea": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 8,
    "script_files": 0,
    "hook_configs": [],
@@ -974,7 +951,7 @@
    "checked_files": 1
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 13,
    "script_files": 88,
    "hook_configs": [
@@ -1011,7 +988,7 @@
    "checked_files": 13
   },
   "nexu-io/open-design": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 566,
    "script_files": 234,
    "hook_configs": [],
@@ -1055,7 +1032,7 @@
    "checked_files": 40
   },
   "nexu-io/opengame": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 434,
    "script_files": 125,
    "hook_configs": [],
@@ -1126,7 +1103,7 @@
    "checked_files": 15
   },
   "paperclipai/paperclip": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 90,
    "script_files": 67,
    "hook_configs": [],
@@ -1196,7 +1173,7 @@
    "checked_files": 40
   },
   "stablyai/orca": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 12,
    "script_files": 0,
    "hook_configs": [
@@ -1211,7 +1188,9 @@
     ],
     "credentials": [],
     "shell": [],
-    "injection": []
+    "injection": [
+     "resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md"
+    ]
    },
    "tree_truncated": false,
    "checked_files": 12
@@ -1232,7 +1211,7 @@
    "checked_files": 0
   },
   "tt-a1i/archify": {
-   "audited_at": "2026-12-02T16:49:47Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 6,
    "script_files": 419,
    "hook_configs": [],
@@ -1250,7 +1229,7 @@
    "checked_files": 6
   },
   "yetone/magpie": {
-   "audited_at": "2026-12-04T10:40:24Z",
+   "audited_at": "2026-12-05T02:55:31Z",
    "skill_files": 11,
    "script_files": 3,
    "hook_configs": [
@@ -1284,6 +1263,6 @@
    "checked_files": 11
   }
  },
- "updated_at": "2026-12-04T10:40:24Z",
+ "updated_at": "2026-12-05T02:55:31Z",
  "note": "규칙 기반 신호일 뿐 — 신호가 없어도 안전이 보장되지 않는다. 원문은 저장하지 않음."
 }
