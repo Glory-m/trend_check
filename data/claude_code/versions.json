@@ -1,5 +1,16 @@
 {
  "versions": {
+  "2.1.339": {
+   "first_seen_at": "2026-12-08T07:07:59Z",
+   "in_changelog": true,
+   "in_release": true,
+   "in_npm": true,
+   "npm_published_at": "2026-12-07T19:41:41.406Z",
+   "release_published_at": "2026-12-07T21:23:46Z",
+   "bullet_source": "changelog",
+   "bullet_count": 123,
+   "emitted": true
+  },
   "2.1.337": {
    "first_seen_at": "2026-12-05T02:55:31Z",
    "in_changelog": true,
@@ -1137,10 +1148,10 @@
   "2.1.220": {
    "first_seen_at": "2026-10-19T06:33:13Z",
    "in_changelog": true,
-   "in_release": true,
+   "in_release": false,
    "in_npm": true,
    "npm_published_at": "2026-07-24T23:11:21.821Z",
-   "release_published_at": "2026-07-25T01:35:55Z",
+   "release_published_at": null,
    "bullet_source": "changelog",
    "bullet_count": 1,
    "emitted": true
@@ -6590,16 +6601,16 @@
    "unlisted_reported": true
   }
  },
- "updated_at": "2026-12-07T02:35:15Z",
+ "updated_at": "2026-12-08T07:07:59Z",
  "dist_tags": {
   "latest": "2.1.337",
-  "next": "2.1.337",
+  "next": "2.1.339",
   "stable": "2.1.332"
  },
  "summary": {
-  "total": 587,
-  "changelog": 453,
-  "npm": 579,
+  "total": 588,
+  "changelog": 454,
+  "npm": 580,
   "release": 100,
   "npm_only": [
    "0.2.6",
