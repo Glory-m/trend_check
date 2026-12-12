@@ -1,21 +1,6 @@
 {
  "errors": [
   {
-   "at": "2026-12-01T09:57:33Z",
-   "step": "official_engineering",
-   "message": "RuntimeError: https://www.anthropic.com/engineering 구조 변경 — 글 링크를 찾지 못함"
-  },
-  {
-   "at": "2026-12-02T16:49:47Z",
-   "step": "search",
-   "message": "결과 1000개 초과 쿼리 — 별 순 상위만 사용, 조건 세분화 검토: topic:claude-code/active(1179)"
-  },
-  {
-   "at": "2026-12-02T16:49:47Z",
-   "step": "official_engineering",
-   "message": "RuntimeError: https://www.anthropic.com/engineering 구조 변경 — 글 링크를 찾지 못함"
-  },
-  {
    "at": "2026-12-03T21:00:19Z",
    "step": "search",
    "message": "결과 1000개 초과 쿼리 — 별 순 상위만 사용, 조건 세분화 검토: topic:claude-code/active(1182)"
@@ -149,49 +134,64 @@
    "at": "2026-12-11T10:55:33Z",
    "step": "official_engineering",
    "message": "RuntimeError: https://www.anthropic.com/engineering 구조 변경 — 글 링크를 찾지 못함"
+  },
+  {
+   "at": "2026-12-12T11:10:55Z",
+   "step": "search",
+   "message": "결과 1000개 초과 쿼리 — 별 순 상위만 사용, 조건 세분화 검토: topic:claude-code/active(1241)"
+  },
+  {
+   "at": "2026-12-12T11:10:55Z",
+   "step": "official_apps_notes",
+   "message": "RuntimeError: 앱 릴리스 노트 구조 변경 — <h3> 날짜 헤딩 없음"
+  },
+  {
+   "at": "2026-12-12T11:10:55Z",
+   "step": "official_engineering",
+   "message": "RuntimeError: https://www.anthropic.com/engineering 구조 변경 — 글 링크를 찾지 못함"
   }
  ],
- "last_run_at": "2026-12-11T10:55:33Z",
+ "last_run_at": "2026-12-12T11:10:55Z",
  "status": "partial",
  "steps": {
   "claude_code": {
    "status": "ok",
-   "detail": "versions=591 new_items=105 bootstrap=False latest=2.1.341",
-   "seconds": 1.9
+   "detail": "versions=592 new_items=83 bootstrap=False latest=2.1.346",
+   "seconds": 2.0
   },
   "watchlist": {
    "status": "ok",
    "detail": "repos=13 failed=0",
-   "seconds": 8.3
+   "seconds": 7.8
   },
   "search": {
    "status": "ok",
-   "detail": "queries=14 repos=1381",
-   "seconds": 108.4
+   "detail": "queries=14 repos=1378",
+   "seconds": 98.5
   },
   "trending": {
    "status": "ok",
    "detail": "relevant=13",
-   "seconds": 3.0
+   "seconds": 2.3
   },
   "hn": {
    "status": "ok",
-   "detail": "new_mentions=1",
-   "seconds": 2.1
+   "detail": "new_mentions=0",
+   "seconds": 2.0
   },
   "official_platform_notes": {
    "status": "ok",
-   "detail": "parsed=391 new_items=3 bootstrap=False",
+   "detail": "parsed=392 new_items=1 bootstrap=False",
    "seconds": 0.3
   },
   "official_apps_notes": {
    "status": "fail",
    "detail": "RuntimeError: 앱 릴리스 노트 구조 변경 — <h3> 날짜 헤딩 없음",
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "official_news": {
    "status": "ok",
-   "detail": "parsed=22 new_items=1 bootstrap=False",
+   "detail": "parsed=22 new_items=0 bootstrap=False",
    "seconds": 0.1
   },
   "official_engineering": {
@@ -202,37 +202,37 @@
   "official_org_repos": {
    "status": "ok",
    "detail": "repos=30 new_items=0 bootstrap=False",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   "candidates": {
    "status": "ok",
-   "detail": "found=1406 tracked=150 entered=3 new_items=3",
-   "seconds": 0.1
+   "detail": "found=1404 tracked=150 entered=1 new_items=1",
+   "seconds": 0.2
   },
   "bench_terminal": {
    "status": "ok",
    "detail": "files=20 fetched=0 new=0 models=13 bootstrap=False",
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "bench_epoch": {
    "status": "ok",
-   "detail": "sets=3 missing=0 bytes=2361727",
+   "detail": "sets=3 missing=0 bytes=2404163",
    "seconds": 0.1
   },
   "analyze": {
    "status": "ok",
-   "detail": "repos=143 history_days=53 surges=6 warnings=0 promote=1 demote=0",
+   "detail": "repos=142 history_days=54 surges=1 warnings=0 promote=0 demote=0",
    "seconds": 0.0
   },
   "audit": {
    "status": "ok",
-   "detail": "targets=43 audited=28 failed=0 pending=0",
-   "seconds": 68.1
+   "detail": "targets=43 audited=28 failed=0 pending=2",
+   "seconds": 65.9
   },
   "classify": {
    "status": "ok",
-   "detail": "reclassified_items=129 files=1",
-   "seconds": 0.3
+   "detail": "reclassified_items=87 files=1",
+   "seconds": 0.4
   },
   "translate": {
    "status": "ok",
@@ -240,42 +240,42 @@
    "seconds": 0.0
   }
  },
- "new_items": 129,
+ "new_items": 87,
  "authenticated": true,
  "rate_limit": {
   "core": {
-   "remaining": 4970,
-   "reset": 1796990140,
+   "remaining": 4959,
+   "reset": 1797077457,
    "limit": 5000
   },
   "search": {
-   "remaining": 20,
-   "reset": 1796986667,
+   "remaining": 21,
+   "reset": 1797073987,
    "limit": 30
   },
   "graphql": {
    "remaining": 5000,
-   "reset": 1796990134,
+   "reset": 1797077455,
    "limit": 5000
   }
  },
  "http_calls": 498,
  "warnings": [
   {
-   "at": "2026-12-11T10:55:33Z",
+   "at": "2026-12-12T11:10:55Z",
    "step": "search",
-   "message": "결과 1000개 초과 쿼리 — 별 순 상위만 사용, 조건 세분화 검토: topic:claude-code/active(1229)"
+   "message": "결과 1000개 초과 쿼리 — 별 순 상위만 사용, 조건 세분화 검토: topic:claude-code/active(1241)"
   },
   {
-   "at": "2026-12-11T10:55:33Z",
+   "at": "2026-12-12T11:10:55Z",
    "step": "official_apps_notes",
    "message": "RuntimeError: 앱 릴리스 노트 구조 변경 — <h3> 날짜 헤딩 없음"
   },
   {
-   "at": "2026-12-11T10:55:33Z",
+   "at": "2026-12-12T11:10:55Z",
    "step": "official_engineering",
    "message": "RuntimeError: https://www.anthropic.com/engineering 구조 변경 — 글 링크를 찾지 못함"
   }
  ],
- "last_success_at": "2026-12-11T10:55:33Z"
+ "last_success_at": "2026-12-12T11:10:55Z"
 }

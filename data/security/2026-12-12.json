@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-12",
+ "flagged": [
+  {
+   "ref": "repo:asgeirtj/system_prompts_leaks",
+   "field": "description",
+   "source": "search",
+   "flags": [
+    "mentions_system_prompt"
+   ],
+   "quarantined": false,
+   "sha256_16": "06505b7d6cb2696a",
+   "length": 300,
+   "url": "https://github.com/asgeirtj/system_prompts_leaks"
+  },
+  {
+   "ref": "repo:asgeirtj/system_prompts_leaks",
+   "field": "description",
+   "source": "search",
+   "flags": [
+    "mentions_system_prompt"
+   ],
+   "quarantined": false,
+   "sha256_16": "06505b7d6cb2696a",
+   "length": 300,
+   "url": "https://github.com/asgeirtj/system_prompts_leaks"
+  }
+ ],
+ "last_scan_at": "2026-12-12T11:10:55Z",
+ "scanned_last_run": 13791,
+ "flagged_count": 2,
+ "quarantined_count": 0,
+ "rules": "collector/safety.py (규칙 기반, AI 미사용)"
+}
