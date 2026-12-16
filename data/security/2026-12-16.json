@@ -38,8 +38,8 @@
    "url": "https://github.com/asgeirtj/system_prompts_leaks"
   }
  ],
- "last_scan_at": "2026-12-15T15:26:53Z",
- "scanned_last_run": 13983,
+ "last_scan_at": "2026-12-16T09:30:53Z",
+ "scanned_last_run": 14033,
  "flagged_count": 3,
  "quarantined_count": 0,
  "rules": "collector/safety.py (규칙 기반, AI 미사용)"
