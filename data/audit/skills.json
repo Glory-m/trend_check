@@ -135,7 +135,7 @@
    "checked_files": 15
   },
   "Graphify-Labs/graphify": {
-   "audited_at": "2026-12-14T09:31:28Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 3,
    "script_files": 113,
    "hook_configs": [
@@ -197,7 +197,7 @@
    "checked_files": 28
   },
   "JuneYaooo/rea-video": {
-   "audited_at": "2026-12-15T15:26:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 1,
    "script_files": 0,
    "hook_configs": [],
@@ -216,7 +216,7 @@
    "checked_files": 1
   },
   "Leonxlnx/taste-skill": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 1,
    "script_files": 153,
    "hook_configs": [],
@@ -269,69 +269,46 @@
    "checked_files": 1
   },
   "NousResearch/hermes-agent": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 185,
    "script_files": 243,
    "hook_configs": [],
    "mcp_configs": [],
    "flags": {
     "network": [
-     "optional-skills/autonomous-ai-agents/grok/SKILL.md",
-     "optional-skills/blockchain/evm/SKILL.md",
      "optional-skills/blockchain/hyperliquid/SKILL.md",
      "optional-skills/blockchain/solana/SKILL.md",
-     "optional-skills/creative/ascii-art/SKILL.md",
-     "optional-skills/creative/baoyu-article-illustrator/SKILL.md",
-     "optional-skills/creative/baoyu-comic/SKILL.md",
-     "optional-skills/creative/comfyui/SKILL.md",
-     "optional-skills/creative/ip-as-logo/SKILL.md"
+     "optional-skills/creative/ascii-art/SKILL.md"
     ],
     "credentials": [
-     "optional-skills/autonomous-ai-agents/antigravity-cli/SKILL.md",
-     "optional-skills/autonomous-ai-agents/grok/SKILL.md",
-     "optional-skills/autonomous-ai-agents/opencode/SKILL.md",
      "optional-skills/blockchain/hyperliquid/SKILL.md",
      "optional-skills/creative/ai-presenter-video/SKILL.md",
      "optional-skills/creative/auteur/SKILL.md",
-     "optional-skills/creative/baoyu-article-illustrator/SKILL.md",
-     "optional-skills/creative/baoyu-comic/SKILL.md",
-     "optional-skills/creative/brag/SKILL.md",
-     "optional-skills/creative/comfyui/SKILL.md",
-     "optional-skills/creative/concept-diagrams/SKILL.md",
-     "optional-skills/creative/kanban-video-orchestrator/SKILL.md"
+     "optional-skills/creative/concept-diagrams/SKILL.md"
     ],
     "shell": [
-     "optional-skills/autonomous-ai-agents/antigravity-cli/SKILL.md",
      "optional-skills/autonomous-ai-agents/openhands/SKILL.md",
-     "optional-skills/blockchain/evm/SKILL.md",
      "optional-skills/blockchain/hyperliquid/SKILL.md",
      "optional-skills/blockchain/solana/SKILL.md",
      "optional-skills/creative/ai-presenter-video/SKILL.md",
      "optional-skills/creative/anatomy/SKILL.md",
      "optional-skills/creative/ascii-art/SKILL.md",
-     "optional-skills/creative/comfyui/SKILL.md",
      "optional-skills/creative/concept-diagrams/SKILL.md",
-     "optional-skills/creative/design-md/SKILL.md",
      "optional-skills/creative/draw-your-font/SKILL.md",
      "optional-skills/creative/excalidraw/SKILL.md",
-     "optional-skills/creative/heartmula/SKILL.md",
      "optional-skills/creative/hyperframes/SKILL.md",
-     "optional-skills/creative/kanban-video-orchestrator/SKILL.md",
-     "optional-skills/creative/meme-generation/SKILL.md",
      "optional-skills/creative/pixel-art/SKILL.md",
      "optional-skills/creative/pretext/SKILL.md",
      "optional-skills/creative/system-atlas/SKILL.md"
     ],
     "injection": [
-     "optional-skills/autonomous-ai-agents/grok/SKILL.md",
-     "optional-skills/creative/brag/SKILL.md",
      "optional-skills/creative/concept-diagrams/SKILL.md",
      "optional-skills/creative/pretext/SKILL.md",
      "optional-skills/creative/sketch/SKILL.md"
     ]
    },
    "tree_truncated": false,
-   "checked_files": 40
+   "checked_files": 24
   },
   "Panniantong/Agent-Reach": {
    "audited_at": "2026-12-12T11:10:55Z",
@@ -494,7 +471,7 @@
    "checked_files": 40
   },
   "anthropics/claude-code": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [
@@ -517,7 +494,7 @@
    "checked_files": 0
   },
   "anthropics/claude-code-action": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [
@@ -536,7 +513,7 @@
    "checked_files": 0
   },
   "anthropics/claude-plugins-official": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 62,
    "script_files": 27,
    "hook_configs": [
@@ -708,7 +685,7 @@
    "checked_files": 40
   },
   "erkamyaman/rust-anything": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 3,
    "script_files": 0,
    "hook_configs": [],
@@ -734,7 +711,7 @@
    "checked_files": 3
   },
   "ersinkoc/phonebox": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -749,7 +726,7 @@
    "checked_files": 0
   },
   "garrytan/gstack": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 81,
    "script_files": 504,
    "hook_configs": [
@@ -826,7 +803,7 @@
    "checked_files": 40
   },
   "gary23w/f-ck_data_brokers": {
-   "audited_at": "2026-12-15T15:26:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -841,7 +818,7 @@
    "checked_files": 0
   },
   "hesreallyhim/awesome-claude-code": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -979,7 +956,7 @@
    "checked_files": 11
   },
   "morluto/rea": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 8,
    "script_files": 0,
    "hook_configs": [],
@@ -1014,9 +991,9 @@
    "checked_files": 1
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 13,
-   "script_files": 95,
+   "script_files": 96,
    "hook_configs": [
     "stack/.claude/settings.json"
    ],
@@ -1051,7 +1028,7 @@
    "checked_files": 13
   },
   "nexu-io/open-design": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 566,
    "script_files": 234,
    "hook_configs": [],
@@ -1095,7 +1072,7 @@
    "checked_files": 40
   },
   "obra/superpowers": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 15,
    "script_files": 6,
    "hook_configs": [
@@ -1122,7 +1099,7 @@
    "checked_files": 15
   },
   "paperclipai/paperclip": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 94,
    "script_files": 67,
    "hook_configs": [],
@@ -1133,7 +1110,11 @@
    "flags": {
     "network": [
      ".agents/skills/create-agent-adapter/SKILL.md",
-     ".agents/skills/create-verification-skill/SKILL.md"
+     ".agents/skills/create-verification-skill/SKILL.md",
+     ".agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
+     ".agents/skills/paperclip-page/SKILL.md",
+     ".agents/skills/paperclip-records/SKILL.md",
+     ".agents/skills/pr-gardening/SKILL.md"
     ],
     "credentials": [
      ".agents/skills/add-product-e2e-eval/SKILL.md",
@@ -1148,7 +1129,14 @@
      ".agents/skills/deal-with-security-advisory/SKILL.md",
      ".agents/skills/diagnose-why-work-stopped/SKILL.md",
      ".agents/skills/fix-failed-paperclip-run/SKILL.md",
-     ".agents/skills/honeycomb-tracing/SKILL.md"
+     ".agents/skills/honeycomb-tracing/SKILL.md",
+     ".agents/skills/paperclip-build-responsibility-interview/SKILL.md",
+     ".agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
+     ".agents/skills/paperclip-evals/SKILL.md",
+     ".agents/skills/paperclip-page/SKILL.md",
+     ".agents/skills/pr-gardening/SKILL.md",
+     ".agents/skills/prcheckloop/SKILL.md",
+     ".agents/skills/release-changelog-discord-message/SKILL.md"
     ],
     "shell": [
      ".agents/skills/add-product-e2e-eval/SKILL.md",
@@ -1161,19 +1149,28 @@
      ".agents/skills/directions-lab/SKILL.md",
      ".agents/skills/doc-maintenance/SKILL.md",
      ".agents/skills/garden-inbox/SKILL.md",
-     ".agents/skills/honeycomb-tracing/SKILL.md"
+     ".agents/skills/honeycomb-tracing/SKILL.md",
+     ".agents/skills/paperclip-create-plugin/SKILL.md",
+     ".agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
+     ".agents/skills/paperclip-page/SKILL.md",
+     ".agents/skills/pr-gardening/SKILL.md",
+     ".agents/skills/prcheckloop/SKILL.md",
+     ".agents/skills/release-changelog-discord-message/SKILL.md",
+     ".agents/skills/release-changelog/SKILL.md",
+     ".agents/skills/release/SKILL.md"
     ],
     "injection": [
      ".agents/skills/company-creator/SKILL.md",
-     ".agents/skills/create-agent-adapter/SKILL.md"
+     ".agents/skills/create-agent-adapter/SKILL.md",
+     ".agents/skills/paperclip-build-responsibility-interview/SKILL.md",
+     ".agents/skills/paperclip-page/SKILL.md"
     ]
    },
    "tree_truncated": false,
-   "checked_files": 21,
-   "budget_exhausted": true
+   "checked_files": 40
   },
   "stablyai/orca": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 12,
    "script_files": 0,
    "hook_configs": [
@@ -1211,7 +1208,7 @@
    "checked_files": 0
   },
   "tt-a1i/archify": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 6,
    "script_files": 484,
    "hook_configs": [],
@@ -1229,7 +1226,7 @@
    "checked_files": 6
   },
   "yetone/magpie": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-17T01:47:36Z",
    "skill_files": 12,
    "script_files": 3,
    "hook_configs": [
@@ -1266,6 +1263,6 @@
    "checked_files": 12
   }
  },
- "updated_at": "2026-12-16T09:30:53Z",
+ "updated_at": "2026-12-17T01:47:36Z",
  "note": "규칙 기반 신호일 뿐 — 신호가 없어도 안전이 보장되지 않는다. 원문은 저장하지 않음."
 }
