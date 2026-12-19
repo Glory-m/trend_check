@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-20",
+ "flagged": [
+  {
+   "ref": "repo:asgeirtj/system_prompts_leaks",
+   "field": "description",
+   "source": "search",
+   "flags": [
+    "mentions_system_prompt"
+   ],
+   "quarantined": false,
+   "sha256_16": "06505b7d6cb2696a",
+   "length": 300,
+   "url": "https://github.com/asgeirtj/system_prompts_leaks"
+  },
+  {
+   "ref": "repo:Piebald-AI/claude-code-system-prompts",
+   "field": "description",
+   "source": "search",
+   "flags": [
+    "mentions_system_prompt"
+   ],
+   "quarantined": false,
+   "sha256_16": "b0c13abafc2e79ae",
+   "length": 166,
+   "url": "https://github.com/Piebald-AI/claude-code-system-prompts"
+  },
+  {
+   "ref": "repo:AhmadHassan-BTed/MyAgentIsSchizophrenic",
+   "field": "description",
+   "source": "search",
+   "flags": [
+    "instruction_override"
+   ],
+   "quarantined": true,
+   "sha256_16": "0d5d2b657f51e006",
+   "length": 154,
+   "url": "https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic"
+  },
+  {
+   "ref": "repo:asgeirtj/system_prompts_leaks",
+   "field": "description",
+   "source": "search",
+   "flags": [
+    "mentions_system_prompt"
+   ],
+   "quarantined": false,
+   "sha256_16": "06505b7d6cb2696a",
+   "length": 300,
+   "url": "https://github.com/asgeirtj/system_prompts_leaks"
+  }
+ ],
+ "last_scan_at": "2026-12-19T23:53:43Z",
+ "scanned_last_run": 14298,
+ "flagged_count": 4,
+ "quarantined_count": 1,
+ "rules": "collector/safety.py (규칙 기반, AI 미사용)"
+}
