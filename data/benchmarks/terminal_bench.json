@@ -226,7 +226,7 @@
  "source": "https://github.com/harbor-framework/terminal-bench-2-1",
  "page": "https://www.tbench.ai/leaderboard/terminal-bench/2.1",
  "license": "Apache-2.0",
- "checked_at": "2026-12-19T23:53:43Z",
+ "checked_at": "2026-12-21T00:24:52Z",
  "rows": [
   {
    "model": "Fable 5",
