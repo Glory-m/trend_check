@@ -92,7 +92,7 @@
    "checked_files": 34
   },
   "DietrichGebert/ponytail": {
-   "audited_at": "2026-12-15T15:26:53Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 15,
    "script_files": 3,
    "hook_configs": [],
@@ -161,7 +161,7 @@
    "checked_files": 3
   },
   "JuliusBrussee/caveman": {
-   "audited_at": "2026-12-16T09:30:53Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 28,
    "script_files": 17,
    "hook_configs": [],
@@ -194,7 +194,7 @@
    "checked_files": 28
   },
   "Leonxlnx/taste-skill": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 17,
    "script_files": 515,
    "hook_configs": [],
@@ -252,15 +252,16 @@
    "checked_files": 1
   },
   "NousResearch/hermes-agent": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 185,
    "script_files": 243,
    "hook_configs": [],
    "mcp_configs": [],
    "flags": {
     "network": [
-     "optional-skills/autonomous-ai-agents/grok/SKILL.md",
-     "optional-skills/blockchain/evm/SKILL.md",
+     "optional-skills/blockchain/hyperliquid/SKILL.md",
+     "optional-skills/blockchain/solana/SKILL.md",
+     "optional-skills/creative/ascii-art/SKILL.md",
      "optional-skills/creative/baoyu-article-illustrator/SKILL.md",
      "optional-skills/creative/baoyu-comic/SKILL.md",
      "optional-skills/creative/comfyui/SKILL.md",
@@ -268,9 +269,9 @@
     ],
     "credentials": [
      "optional-skills/autonomous-ai-agents/antigravity-cli/SKILL.md",
-     "optional-skills/autonomous-ai-agents/grok/SKILL.md",
-     "optional-skills/autonomous-ai-agents/opencode/SKILL.md",
+     "optional-skills/blockchain/hyperliquid/SKILL.md",
      "optional-skills/creative/ai-presenter-video/SKILL.md",
+     "optional-skills/creative/auteur/SKILL.md",
      "optional-skills/creative/baoyu-article-illustrator/SKILL.md",
      "optional-skills/creative/baoyu-comic/SKILL.md",
      "optional-skills/creative/brag/SKILL.md",
@@ -280,8 +281,11 @@
     ],
     "shell": [
      "optional-skills/autonomous-ai-agents/antigravity-cli/SKILL.md",
-     "optional-skills/blockchain/evm/SKILL.md",
+     "optional-skills/blockchain/hyperliquid/SKILL.md",
+     "optional-skills/blockchain/solana/SKILL.md",
      "optional-skills/creative/ai-presenter-video/SKILL.md",
+     "optional-skills/creative/anatomy/SKILL.md",
+     "optional-skills/creative/ascii-art/SKILL.md",
      "optional-skills/creative/comfyui/SKILL.md",
      "optional-skills/creative/concept-diagrams/SKILL.md",
      "optional-skills/creative/design-md/SKILL.md",
@@ -290,12 +294,12 @@
      "optional-skills/creative/heartmula/SKILL.md",
      "optional-skills/creative/hyperframes/SKILL.md",
      "optional-skills/creative/kanban-video-orchestrator/SKILL.md",
+     "optional-skills/creative/meme-generation/SKILL.md",
      "optional-skills/creative/pixel-art/SKILL.md",
      "optional-skills/creative/pretext/SKILL.md",
      "optional-skills/creative/system-atlas/SKILL.md"
     ],
     "injection": [
-     "optional-skills/autonomous-ai-agents/grok/SKILL.md",
      "optional-skills/creative/brag/SKILL.md",
      "optional-skills/creative/concept-diagrams/SKILL.md",
      "optional-skills/creative/pretext/SKILL.md",
@@ -303,7 +307,7 @@
     ]
    },
    "tree_truncated": false,
-   "checked_files": 33
+   "checked_files": 35
   },
   "RinDig/icm-architect": {
    "audited_at": "2026-12-22T02:41:39Z",
@@ -434,50 +438,8 @@
    "tree_truncated": false,
    "checked_files": 0
   },
-  "addyosmani/agent-skills": {
-   "audited_at": "2026-12-19T23:53:43Z",
-   "skill_files": 26,
-   "script_files": 3,
-   "hook_configs": [],
-   "mcp_configs": [],
-   "flags": {
-    "network": [],
-    "credentials": [
-     "skills/browser-testing-with-devtools/SKILL.md",
-     "skills/ci-cd-and-automation/SKILL.md",
-     "skills/code-review-and-quality/SKILL.md",
-     "skills/constraint-driven-development/SKILL.md",
-     "skills/context-engineering/SKILL.md",
-     "skills/documentation-and-adrs/SKILL.md",
-     "skills/git-workflow-and-versioning/SKILL.md",
-     "skills/observability-and-instrumentation/SKILL.md",
-     "skills/security-and-hardening/SKILL.md",
-     "skills/shipping-and-launch/SKILL.md",
-     "skills/spec-driven-development/SKILL.md",
-     "skills/test-driven-development/SKILL.md"
-    ],
-    "shell": [
-     "skills/accessibility-engineering/SKILL.md",
-     "skills/debugging-and-error-recovery/SKILL.md",
-     "skills/documentation-and-adrs/SKILL.md",
-     "skills/doubt-driven-development/SKILL.md",
-     "skills/git-workflow-and-versioning/SKILL.md",
-     "skills/idea-refine/SKILL.md",
-     "skills/performance-optimization/SKILL.md"
-    ],
-    "injection": [
-     "skills/code-simplification/SKILL.md",
-     "skills/debugging-and-error-recovery/SKILL.md",
-     "skills/frontend-ui-engineering/SKILL.md",
-     "skills/security-and-hardening/SKILL.md",
-     "skills/source-driven-development/SKILL.md"
-    ]
-   },
-   "tree_truncated": false,
-   "checked_files": 26
-  },
   "affaan-m/ECC": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 1144,
    "script_files": 172,
    "hook_configs": [
@@ -534,7 +496,7 @@
    "checked_files": 40
   },
   "anthropics/claude-code": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [
@@ -557,7 +519,7 @@
    "checked_files": 0
   },
   "anthropics/claude-code-action": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [
@@ -667,9 +629,9 @@
    "checked_files": 0
   },
   "anthropics/skills": {
-   "audited_at": "2026-12-18T00:38:57Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 20,
-   "script_files": 80,
+   "script_files": 81,
    "hook_configs": [],
    "mcp_configs": [],
    "flags": {
@@ -695,6 +657,28 @@
      "skills/algorithmic-art/SKILL.md",
      "skills/claude-api/SKILL.md"
     ]
+   },
+   "tree_truncated": false,
+   "checked_files": 20
+  },
+  "ccch1mneyyy/dsh-Go": {
+   "audited_at": "2026-12-23T01:25:46Z",
+   "skill_files": 20,
+   "script_files": 22,
+   "hook_configs": [],
+   "mcp_configs": [],
+   "flags": {
+    "network": [],
+    "credentials": [
+     ".agents/skills/bug/SKILL.md",
+     ".agents/skills/vuln-check/SKILL.md"
+    ],
+    "shell": [
+     "app/assets/skills/dsh-go-plugin/SKILL.md",
+     "app/assets/skills/dsh-go-support/SKILL.md",
+     "sdk/plugin-kit/skill/SKILL.md"
+    ],
+    "injection": []
    },
    "tree_truncated": false,
    "checked_files": 20
@@ -762,8 +746,23 @@
    "tree_truncated": false,
    "checked_files": 40
   },
+  "earendil-works/pi": {
+   "audited_at": "2026-12-23T01:25:46Z",
+   "skill_files": 18,
+   "script_files": 4,
+   "hook_configs": [],
+   "mcp_configs": [],
+   "flags": {
+    "network": [],
+    "credentials": [],
+    "shell": [],
+    "injection": []
+   },
+   "tree_truncated": false,
+   "checked_files": 18
+  },
   "erkamyaman/rust-anything": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 3,
    "script_files": 0,
    "hook_configs": [],
@@ -788,25 +787,10 @@
    "tree_truncated": false,
    "checked_files": 3
   },
-  "ersinkoc/phonebox": {
-   "audited_at": "2026-12-22T02:41:39Z",
-   "skill_files": 0,
-   "script_files": 0,
-   "hook_configs": [],
-   "mcp_configs": [],
-   "flags": {
-    "network": [],
-    "credentials": [],
-    "shell": [],
-    "injection": []
-   },
-   "tree_truncated": false,
-   "checked_files": 0
-  },
   "garrytan/gstack": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 82,
-   "script_files": 508,
+   "script_files": 507,
    "hook_configs": [
     "plugins/gstack/hooks/hooks.json"
    ],
@@ -881,7 +865,7 @@
    "checked_files": 40
   },
   "gary23w/f-ck_data_brokers": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -895,8 +879,90 @@
    "tree_truncated": false,
    "checked_files": 0
   },
+  "google/skills": {
+   "audited_at": "2026-12-23T01:25:46Z",
+   "skill_files": 252,
+   "script_files": 334,
+   "hook_configs": [],
+   "mcp_configs": [
+    "plugins/cloud/google-cloud-developer/.mcp.json",
+    "plugins/health/google-health-developer/.mcp.json",
+    "plugins/home/google-home-developer/.mcp.json"
+   ],
+   "flags": {
+    "network": [
+     "plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md",
+     "plugins/cloud/google-cloud-developer/skills/retrieving-developer-knowledge/SKILL.md",
+     "plugins/health/google-health-developer/skills/finding-google-skills/SKILL.md",
+     "plugins/home/google-home-developer/skills/finding-google-skills/SKILL.md",
+     "skills/ads/google-mobile-ads-android-migrate-to-next-gen/SKILL.md",
+     "skills/cloud/agent-platform-deploy/SKILL.md",
+     "skills/cloud/agent-platform-inference/SKILL.md",
+     "skills/cloud/agent-platform-migrate-from-ai-studio/SKILL.md",
+     "skills/cloud/agent-platform-prompt-management/SKILL.md"
+    ],
+    "credentials": [
+     "plugins/cloud/google-cloud-developer/skills/gcloud/SKILL.md",
+     "plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-auth/SKILL.md",
+     "plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-onboarding/SKILL.md",
+     "plugins/cloud/google-cloud-developer/skills/retrieving-developer-knowledge/SKILL.md",
+     "skills/ads/data-manager-api-setup/SKILL.md",
+     "skills/ads/google-ads-api-account-diagnostics/SKILL.md",
+     "skills/ads/google-ads-api-mcp-setup/SKILL.md",
+     "skills/ads/google-ads-api-quickstart/SKILL.md",
+     "skills/analytics/google-analytics-admin-api-basics/SKILL.md",
+     "skills/analytics/google-analytics-data-api-basics/SKILL.md",
+     "skills/cloud/agent-platform-access-audit/SKILL.md",
+     "skills/cloud/agent-platform-agent-registry/SKILL.md",
+     "skills/cloud/agent-platform-architecture/SKILL.md",
+     "skills/cloud/agent-platform-autorater-customization/SKILL.md",
+     "skills/cloud/agent-platform-deploy/SKILL.md",
+     "skills/cloud/agent-platform-endpoint-management/SKILL.md",
+     "skills/cloud/agent-platform-inference/SKILL.md",
+     "skills/cloud/agent-platform-migrate-from-ai-studio/SKILL.md",
+     "skills/cloud/agent-platform-prompt-management/SKILL.md",
+     "skills/cloud/agent-platform-rag-engine-management/SKILL.md"
+    ],
+    "shell": [
+     "plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md",
+     "plugins/cloud/google-cloud-developer/skills/gcloud/SKILL.md",
+     "plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-onboarding/SKILL.md",
+     "plugins/cloud/google-cloud-developer/skills/retrieving-developer-knowledge/SKILL.md",
+     "plugins/health/google-health-developer/skills/finding-google-skills/SKILL.md",
+     "plugins/home/google-home-developer/skills/finding-google-skills/SKILL.md",
+     "skills/ads/data-manager-api-setup/SKILL.md",
+     "skills/ads/google-ads-api-mcp-setup/SKILL.md",
+     "skills/ads/google-ads-api-quickstart/SKILL.md",
+     "skills/ads/google-mobile-ads-android-migrate-to-next-gen/SKILL.md",
+     "skills/analytics/google-analytics-admin-api-basics/SKILL.md",
+     "skills/analytics/google-analytics-data-api-basics/SKILL.md",
+     "skills/cloud/agent-platform-access-audit/SKILL.md",
+     "skills/cloud/agent-platform-agent-registry/SKILL.md",
+     "skills/cloud/agent-platform-alert-configuration/SKILL.md",
+     "skills/cloud/agent-platform-architecture/SKILL.md",
+     "skills/cloud/agent-platform-autorater-customization/SKILL.md",
+     "skills/cloud/agent-platform-deploy/SKILL.md",
+     "skills/cloud/agent-platform-endpoint-management/SKILL.md",
+     "skills/cloud/agent-platform-eval-flywheel/SKILL.md"
+    ],
+    "injection": [
+     "skills/ads/google-ads-api-quickstart/SKILL.md",
+     "skills/ads/google-mobile-ads-android-migrate-to-next-gen/SKILL.md",
+     "skills/ads/google-publisher-tag-migrate-to-setconfig/SKILL.md",
+     "skills/analytics/google-analytics-admin-api-basics/SKILL.md",
+     "skills/analytics/google-analytics-data-api-basics/SKILL.md",
+     "skills/cloud/agent-platform-agent-registry/SKILL.md",
+     "skills/cloud/agent-platform-alert-configuration/SKILL.md",
+     "skills/cloud/agent-platform-endpoint-management/SKILL.md",
+     "skills/cloud/agent-platform-eval-flywheel/SKILL.md",
+     "skills/cloud/agent-platform-migrate-from-ai-studio/SKILL.md"
+    ]
+   },
+   "tree_truncated": false,
+   "checked_files": 40
+  },
   "hesreallyhim/awesome-claude-code": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -1034,7 +1100,7 @@
    "checked_files": 11
   },
   "morluto/rea": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 8,
    "script_files": 0,
    "hook_configs": [],
@@ -1069,7 +1135,7 @@
    "checked_files": 1
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 13,
    "script_files": 106,
    "hook_configs": [
@@ -1106,7 +1172,7 @@
    "checked_files": 13
   },
   "nexu-io/open-design": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 566,
    "script_files": 234,
    "hook_configs": [],
@@ -1176,79 +1242,8 @@
    "tree_truncated": false,
    "checked_files": 15
   },
-  "paperclipai/paperclip": {
-   "audited_at": "2026-12-22T02:41:39Z",
-   "skill_files": 94,
-   "script_files": 67,
-   "hook_configs": [],
-   "mcp_configs": [
-    "integrations/assistant-plugins/claude/paperclip/.mcp.json",
-    "integrations/assistant-plugins/openai/paperclip/.mcp.json"
-   ],
-   "flags": {
-    "network": [
-     ".agents/skills/create-agent-adapter/SKILL.md",
-     ".agents/skills/create-verification-skill/SKILL.md",
-     ".agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
-     ".agents/skills/paperclip-page/SKILL.md",
-     ".agents/skills/paperclip-records/SKILL.md",
-     ".agents/skills/pr-gardening/SKILL.md"
-    ],
-    "credentials": [
-     ".agents/skills/add-product-e2e-eval/SKILL.md",
-     ".agents/skills/add-runner-eval/SKILL.md",
-     ".agents/skills/channels-queues-and-workflows/SKILL.md",
-     ".agents/skills/company-creator/SKILL.md",
-     ".agents/skills/create-agent-adapter/SKILL.md",
-     ".agents/skills/create-connector/SKILL.md",
-     ".agents/skills/create-external-bot-integration/SKILL.md",
-     ".agents/skills/create-paperclip-bundled-skill/SKILL.md",
-     ".agents/skills/create-runner-adapter/SKILL.md",
-     ".agents/skills/deal-with-security-advisory/SKILL.md",
-     ".agents/skills/diagnose-why-work-stopped/SKILL.md",
-     ".agents/skills/fix-failed-paperclip-run/SKILL.md",
-     ".agents/skills/honeycomb-tracing/SKILL.md",
-     ".agents/skills/paperclip-build-responsibility-interview/SKILL.md",
-     ".agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
-     ".agents/skills/paperclip-evals/SKILL.md",
-     ".agents/skills/paperclip-page/SKILL.md",
-     ".agents/skills/pr-gardening/SKILL.md",
-     ".agents/skills/prcheckloop/SKILL.md",
-     ".agents/skills/release-changelog-discord-message/SKILL.md"
-    ],
-    "shell": [
-     ".agents/skills/add-product-e2e-eval/SKILL.md",
-     ".agents/skills/add-runner-eval/SKILL.md",
-     ".agents/skills/channels-queues-and-workflows/SKILL.md",
-     ".agents/skills/check-pr/SKILL.md",
-     ".agents/skills/company-creator/SKILL.md",
-     ".agents/skills/create-issue-interaction-ui/SKILL.md",
-     ".agents/skills/create-paperclip-bundled-skill/SKILL.md",
-     ".agents/skills/directions-lab/SKILL.md",
-     ".agents/skills/doc-maintenance/SKILL.md",
-     ".agents/skills/garden-inbox/SKILL.md",
-     ".agents/skills/honeycomb-tracing/SKILL.md",
-     ".agents/skills/paperclip-create-plugin/SKILL.md",
-     ".agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
-     ".agents/skills/paperclip-page/SKILL.md",
-     ".agents/skills/pr-gardening/SKILL.md",
-     ".agents/skills/prcheckloop/SKILL.md",
-     ".agents/skills/release-changelog-discord-message/SKILL.md",
-     ".agents/skills/release-changelog/SKILL.md",
-     ".agents/skills/release/SKILL.md"
-    ],
-    "injection": [
-     ".agents/skills/company-creator/SKILL.md",
-     ".agents/skills/create-agent-adapter/SKILL.md",
-     ".agents/skills/paperclip-build-responsibility-interview/SKILL.md",
-     ".agents/skills/paperclip-page/SKILL.md"
-    ]
-   },
-   "tree_truncated": false,
-   "checked_files": 40
-  },
   "stablyai/orca": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 12,
    "script_files": 0,
    "hook_configs": [
@@ -1286,7 +1281,7 @@
    "checked_files": 0
   },
   "tt-a1i/archify": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 6,
    "script_files": 588,
    "hook_configs": [],
@@ -1304,8 +1299,8 @@
    "checked_files": 6
   },
   "yetone/magpie": {
-   "audited_at": "2026-12-22T02:41:39Z",
-   "skill_files": 12,
+   "audited_at": "2026-12-23T01:25:46Z",
+   "skill_files": 30,
    "script_files": 3,
    "hook_configs": [
     "internal/library/testdata/nowledge-codex/hooks/hooks.json"
@@ -1322,12 +1317,17 @@
     "credentials": [
      "internal/cli/testdata/magpie-setup/SKILL.md",
      "internal/gateway/testdata/magpie-api/SKILL.md",
+     "internal/library/testdata/skillcalls/mattpocock/skills/engineering/ask-matt/SKILL.md",
+     "internal/library/testdata/skillcalls/mattpocock/skills/productivity/handoff/SKILL.md",
+     "internal/library/testdata/skillcalls/superpowers/skills/executing-plans/SKILL.md",
      "internal/skillscan/testdata/docurl/SKILL.md",
      "internal/skillscan/testdata/hidden/SKILL.md"
     ],
     "shell": [
      "internal/cli/testdata/magpie-setup/SKILL.md",
      "internal/gateway/testdata/magpie-api/SKILL.md",
+     "internal/library/testdata/skillcalls/superpowers/skills/test-driven-development/SKILL.md",
+     "internal/library/testdata/skillcalls/superpowers/skills/writing-plans/SKILL.md",
      "internal/skillscan/testdata/clean/SKILL.md",
      "internal/skillscan/testdata/docurl/SKILL.md",
      "internal/skillscan/testdata/webguide/SKILL.md"
@@ -1338,9 +1338,9 @@
     ]
    },
    "tree_truncated": false,
-   "checked_files": 12
+   "checked_files": 30
   }
  },
- "updated_at": "2026-12-22T02:41:39Z",
+ "updated_at": "2026-12-23T01:25:46Z",
  "note": "규칙 기반 신호일 뿐 — 신호가 없어도 안전이 보장되지 않는다. 원문은 저장하지 않음."
 }

@@ -2,6 +2,20 @@
  "source": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
  "versions": [
   {
+   "version": "2.1.356",
+   "published_at": "2026-12-22T18:39:24.378Z",
+   "bullets": [
+    "Bug fixes and reliability improvements"
+   ]
+  },
+  {
+   "version": "2.1.355",
+   "published_at": "2026-12-22T05:44:20.272Z",
+   "bullets": [
+    "Bug fixes and reliability improvements"
+   ]
+  },
+  {
    "version": "2.1.354",
    "published_at": "2026-12-21T18:16:34.665Z",
    "bullets": [
