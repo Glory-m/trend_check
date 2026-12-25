@@ -2,6 +2,13 @@
  "source": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
  "versions": [
   {
+   "version": "2.1.358",
+   "published_at": "2026-12-24T03:45:46.127Z",
+   "bullets": [
+    "Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing"
+   ]
+  },
+  {
    "version": "2.1.357",
    "published_at": "2026-12-23T02:55:03.622Z",
    "bullets": [

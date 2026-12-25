@@ -64,7 +64,8 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "repos": {
   "0x4m4/hexstrike-ai": [
@@ -132,7 +133,8 @@
    null,
    null,
    16438,
-   16565
+   16565,
+   16723
   ],
   "1jehuang/jcode": [
    null,
@@ -199,6 +201,7 @@
    23048,
    23469,
    23752,
+   null,
    null
   ],
   "A7s-AI/a7s-builder": [
@@ -266,6 +269,7 @@
    null,
    775,
    814,
+   null,
    null
   ],
   "AgriciDaniel/claude-obsidian": [
@@ -279,6 +283,7 @@
    15815,
    15863,
    15891,
+   null,
    null,
    null,
    null,
@@ -400,7 +405,8 @@
    36408,
    36507,
    36617,
-   36707
+   36707,
+   36791
   ],
   "Alishahryar1/free-claude-code": [
    61717,
@@ -467,7 +473,8 @@
    81299,
    81477,
    81613,
-   81759
+   81759,
+   81896
   ],
   "Ansub/tv-detox": [
    null,
@@ -497,6 +504,7 @@
    2333,
    2345,
    2355,
+   null,
    null,
    null,
    null,
@@ -601,7 +609,76 @@
    null,
    null,
    null,
+   null,
    null
+  ],
+  "BerriAI/litellm": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   65784
   ],
   "BigPizzaV3/ClaudeMom": [
    null,
@@ -637,6 +714,7 @@
    null,
    null,
    647,
+   null,
    null,
    null,
    null,
@@ -735,10 +813,12 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "CherryHQ/cherry-studio": [
    52735,
+   null,
    null,
    null,
    null,
@@ -869,7 +949,8 @@
    64011,
    64045,
    64092,
-   64278
+   64278,
+   64602
   ],
   "ComposioHQ/awesome-claude-skills": [
    77414,
@@ -936,7 +1017,8 @@
    81977,
    82039,
    82083,
-   82147
+   82147,
+   82202
   ],
   "ConardLi/garden-skills": [
    null,
@@ -958,6 +1040,7 @@
    null,
    null,
    14154,
+   null,
    null,
    null,
    null,
@@ -1070,6 +1153,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "D4Vinci/Scrapling": [
@@ -1137,7 +1221,8 @@
    110079,
    110192,
    110280,
-   110394
+   110394,
+   110485
   ],
   "DIYgod/pinky": [
    null,
@@ -1197,6 +1282,7 @@
    3397,
    3429,
    3462,
+   null,
    null,
    null,
    null,
@@ -1271,10 +1357,12 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "DayuanJiang/next-ai-draw-io": [
    36322,
+   null,
    null,
    null,
    null,
@@ -1405,6 +1493,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "DenisSergeevitch/ex-ussr-kinship-research": [
@@ -1445,6 +1534,7 @@
    2721,
    2735,
    2752,
+   null,
    null,
    null,
    null,
@@ -1539,7 +1629,8 @@
    50209,
    50246,
    50282,
-   50320
+   50320,
+   50355
   ],
   "Developing-Gamer/agent-sim": [
    null,
@@ -1584,6 +1675,7 @@
    null,
    null,
    636,
+   null,
    null,
    null,
    null,
@@ -1673,6 +1765,7 @@
    217196,
    null,
    null,
+   null,
    null
   ],
   "Dodaios/ste80-humanizer": [
@@ -1740,6 +1833,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Donchitos/Claude-Code-Game-Studios": [
@@ -1772,6 +1866,7 @@
    38983,
    39306,
    39569,
+   null,
    null,
    null,
    null,
@@ -1874,7 +1969,8 @@
    6933,
    7046,
    7113,
-   7231
+   7231,
+   null
   ],
   "EL4CTEO/fast-anything": [
    null,
@@ -1941,7 +2037,8 @@
    8064,
    8145,
    8186,
-   8201
+   8201,
+   8237
   ],
   "EL4CTEO/rust-blender-mcp": [
    null,
@@ -2005,6 +2102,7 @@
    1580,
    1601,
    1624,
+   null,
    null,
    null,
    null,
@@ -2075,12 +2173,14 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "EveryInc/compound-engineering-plugin": [
    25605,
    25613,
    25625,
+   null,
    null,
    null,
    null,
@@ -2209,6 +2309,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Folkbench/folkbench": [
@@ -2261,6 +2362,7 @@
    5940,
    6244,
    6526,
+   null,
    null,
    null,
    null,
@@ -2343,10 +2445,12 @@
    65685,
    65873,
    66105,
-   66322
+   66322,
+   66496
   ],
   "Gathin23/tv-vibehack": [
    3079,
+   null,
    null,
    null,
    null,
@@ -2477,6 +2581,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "GortexAI/franco": [
@@ -2488,6 +2593,7 @@
    null,
    626,
    732,
+   null,
    null,
    null,
    null,
@@ -2611,11 +2717,13 @@
    163225,
    163645,
    164036,
-   164383
+   164383,
+   164688
   ],
   "HarnessMD/munder-difflin": [
    8901,
    8925,
+   null,
    null,
    null,
    null,
@@ -2745,6 +2853,7 @@
    801,
    1220,
    null,
+   null,
    null
   ],
   "INK-Q/agy-fast": [
@@ -2812,7 +2921,8 @@
    6035,
    6137,
    6184,
-   6242
+   6242,
+   6300
   ],
   "Imbad0202/academic-research-skills": [
    52894,
@@ -2879,7 +2989,8 @@
    61305,
    61418,
    61509,
-   61614
+   61614,
+   61731
   ],
   "JCodesMore/ai-website-cloner-template": [
    null,
@@ -2946,7 +3057,8 @@
    41353,
    41390,
    41418,
-   41451
+   41451,
+   41488
   ],
   "Jakeschincariol/day-trader-skill": [
    null,
@@ -2981,6 +3093,7 @@
    8228,
    8433,
    8621,
+   null,
    null,
    null,
    null,
@@ -3080,6 +3193,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Jakeschincariol/replica-skill": [
@@ -3098,6 +3212,7 @@
    6672,
    6816,
    6995,
+   null,
    null,
    null,
    null,
@@ -3214,6 +3329,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Jakubantalik/transitions.dev": [
@@ -3281,6 +3397,7 @@
    null,
    null,
    7474,
+   null,
    null
   ],
   "JamesDimachkie/make-the-film": [
@@ -3348,6 +3465,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "JetBrains/thinkrail": [
@@ -3369,6 +3487,7 @@
    7197,
    7417,
    7603,
+   null,
    null,
    null,
    null,
@@ -3482,6 +3601,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "JosssphZhou/poki": [
@@ -3532,6 +3652,7 @@
    2426,
    2462,
    2469,
+   null,
    null,
    null,
    null,
@@ -3616,7 +3737,8 @@
    127863,
    128088,
    128270,
-   128448
+   128448,
+   128609
   ],
   "JuneYaooo/rea-video": [
    null,
@@ -3683,7 +3805,8 @@
    20651,
    20915,
    21119,
-   21408
+   21408,
+   21662
   ],
   "K-Dense-AI/scientific-agent-skills": [
    52764,
@@ -3750,7 +3873,8 @@
    61116,
    61267,
    61396,
-   61531
+   61531,
+   61651
   ],
   "KKKKhazix/agent-autoloop": [
    null,
@@ -3817,7 +3941,8 @@
    7546,
    7568,
    7573,
-   7594
+   7594,
+   7615
   ],
   "KKKKhazix/khazix-skills": [
    null,
@@ -3879,6 +4004,7 @@
    23915,
    23975,
    24099,
+   null,
    null,
    null,
    null,
@@ -3951,7 +4077,8 @@
    97177,
    97304,
    97401,
-   97487
+   97487,
+   97574
   ],
   "Leonxlnx/cinetic": [
    null,
@@ -4018,7 +4145,8 @@
    6852,
    9065,
    10472,
-   11650
+   11650,
+   12336
   ],
   "Leonxlnx/earshot": [
    1076,
@@ -4085,7 +4213,8 @@
    7563,
    7616,
    7666,
-   7735
+   7735,
+   7782
   ],
   "Leonxlnx/taste-skill": [
    99071,
@@ -4152,13 +4281,15 @@
    131692,
    132104,
    132473,
-   132930
+   132930,
+   133280
   ],
   "LiCinCan/blender-ai-mcp-addon": [
    792,
    938,
    936,
    975,
+   null,
    null,
    null,
    null,
@@ -4286,12 +4417,14 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "MadsLorentzen/ai-job-search": [
    54842,
    57202,
    60495,
+   null,
    null,
    null,
    null,
@@ -4420,6 +4553,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "MengTo/Skills": [
@@ -4487,6 +4621,7 @@
    null,
    12532,
    13174,
+   null,
    null
   ],
   "Misakago/banana-live2d-studio": [
@@ -4546,6 +4681,7 @@
    null,
    null,
    3178,
+   null,
    null,
    null,
    null,
@@ -4621,7 +4757,8 @@
    3780,
    3847,
    3917,
-   3984
+   3984,
+   4028
   ],
   "Moh4696/cinematic-skill": [
    null,
@@ -4654,6 +4791,7 @@
    null,
    null,
    656,
+   null,
    null,
    null,
    null,
@@ -4755,6 +4893,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "N1nEmAn/sapper-v2": [
@@ -4822,6 +4961,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "NVIDIA/SkillEvaluator": [
@@ -4857,6 +4997,7 @@
    2855,
    null,
    3770,
+   null,
    null,
    null,
    null,
@@ -4956,7 +5097,8 @@
    30134,
    30275,
    30363,
-   30466
+   30466,
+   30549
   ],
   "NVlabs/nanolize": [
    null,
@@ -5023,10 +5165,12 @@
    null,
    null,
    null,
-   2122
+   2122,
+   2514
   ],
   "Nanako0129/sepia": [
    3240,
+   null,
    null,
    null,
    null,
@@ -5157,6 +5301,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "NiazMorshed2007/reanimate": [
@@ -5224,6 +5369,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Noniv/web-ocean": [
@@ -5237,6 +5383,7 @@
    915,
    923,
    925,
+   null,
    null,
    null,
    null,
@@ -5358,7 +5505,8 @@
    274874,
    275243,
    275515,
-   275749
+   275749,
+   275992
   ],
   "Nutlope/hallmark": [
    null,
@@ -5392,6 +5540,7 @@
    55502,
    56223,
    56949,
+   null,
    null,
    null,
    null,
@@ -5492,7 +5641,8 @@
    1195,
    1276,
    1320,
-   1398
+   1398,
+   null
   ],
   "Oldcircle/geo-sleuth": [
    3416,
@@ -5559,6 +5709,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Orkas-AI/Orkas": [
@@ -5576,6 +5727,7 @@
    null,
    null,
    6152,
+   null,
    null,
    null,
    null,
@@ -5693,6 +5845,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Panniantong/Agent-Reach": [
@@ -5760,7 +5913,8 @@
    null,
    122765,
    122996,
-   123222
+   123222,
+   123440
   ],
   "PopostAI/popost": [
    null,
@@ -5827,7 +5981,8 @@
    7174,
    8149,
    8884,
-   9992
+   9992,
+   10601
   ],
   "PurpleDoubleD/locally-uncensored": [
    null,
@@ -5888,6 +6043,7 @@
    8827,
    9476,
    9635,
+   null,
    null,
    null,
    null,
@@ -5961,6 +6117,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "QwenLM/qwen-code": [
@@ -5994,6 +6151,7 @@
    30350,
    null,
    30669,
+   null,
    null,
    null,
    null,
@@ -6095,6 +6253,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Ryze-AI-Adgent/open-seo-mcp-claude-skills": [
@@ -6162,6 +6321,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Ryze-AI-Adgent/open-seo-mcp-skills": [
@@ -6181,6 +6341,7 @@
    8355,
    8556,
    8732,
+   null,
    null,
    null,
    null,
@@ -6296,6 +6457,7 @@
    12953,
    null,
    null,
+   null,
    null
   ],
   "Sudhendra/pretrain-index": [
@@ -6363,7 +6525,8 @@
    816,
    1662,
    1733,
-   1772
+   1772,
+   1796
   ],
   "TauricResearch/TradingAgents": [
    null,
@@ -6413,6 +6576,7 @@
    null,
    null,
    125179,
+   null,
    null,
    null,
    null,
@@ -6497,12 +6661,14 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "Tejashmakwana/motionmaxxing": [
    882,
    907,
    934,
+   null,
    null,
    null,
    null,
@@ -6631,6 +6797,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "TestingSpecialist999/Global-AI-API-Gateway-Rankings": [
@@ -6697,6 +6864,7 @@
    null,
    868,
    778,
+   null,
    null,
    null
   ],
@@ -6765,7 +6933,8 @@
    1603,
    1866,
    1986,
-   2093
+   2093,
+   2190
   ],
   "TradesmanRecord/GitHub-Copilot-app": [
    null,
@@ -6796,6 +6965,7 @@
    null,
    null,
    665,
+   null,
    null,
    null,
    null,
@@ -6899,6 +7069,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "TrapBladesmith/GitHub-Copilot-app": [
@@ -6930,6 +7101,7 @@
    null,
    null,
    664,
+   null,
    null,
    null,
    null,
@@ -7033,6 +7205,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "TurkeyDesignate/GitHub-Copilot-app": [
@@ -7064,6 +7237,7 @@
    null,
    null,
    664,
+   null,
    null,
    null,
    null,
@@ -7167,6 +7341,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "UnderleveledBuilder/awesome-short-drama-skills": [
@@ -7187,6 +7362,7 @@
    null,
    1674,
    1731,
+   null,
    null,
    null,
    null,
@@ -7301,7 +7477,8 @@
    28105,
    28294,
    28461,
-   28662
+   28662,
+   28858
   ],
   "VoltAgent/awesome-agent-skills": [
    35971,
@@ -7358,6 +7535,7 @@
    37969,
    38003,
    38023,
+   null,
    null,
    null,
    null,
@@ -7435,6 +7613,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "VoltAgent/awesome-openclaw-skills": [
@@ -7502,7 +7681,8 @@
    null,
    54381,
    54404,
-   54420
+   54420,
+   54435
   ],
   "VoltAgent/claude-code-skills": [
    null,
@@ -7569,6 +7749,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "WebBookkeeper/GitHub-Copilot-app": [
@@ -7600,6 +7781,7 @@
    null,
    null,
    663,
+   null,
    null,
    null,
    null,
@@ -7703,7 +7885,8 @@
    47812,
    47894,
    47964,
-   48022
+   48022,
+   48087
   ],
   "XiaoyeCodes/code-animation-prompts": [
    null,
@@ -7728,6 +7911,7 @@
    705,
    768,
    833,
+   null,
    null,
    null,
    null,
@@ -7837,7 +8021,8 @@
    4403,
    4648,
    4890,
-   4535
+   4535,
+   null
   ],
   "Yeachan-Heo/oh-my-claudecode": [
    40057,
@@ -7904,7 +8089,8 @@
    41407,
    41409,
    41411,
-   41417
+   41417,
+   41419
   ],
   "YeonwooSung/my-claude-code-mods": [
    1057,
@@ -7914,6 +8100,7 @@
    1099,
    1100,
    1089,
+   null,
    null,
    null,
    null,
@@ -8038,6 +8225,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "ZiChuanLan/agent-purge": [
@@ -8105,7 +8293,76 @@
    null,
    null,
    null,
+   null,
    null
+  ],
+  "adaptyteam/paywall-expert": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   1090
   ],
   "addyosmani/agent-skills": [
    108383,
@@ -8172,7 +8429,8 @@
    125936,
    126090,
    126300,
-   126498
+   126498,
+   126630
   ],
   "affaan-m/ECC": [
    283571,
@@ -8239,7 +8497,8 @@
    325777,
    326362,
    326896,
-   327501
+   327501,
+   328161
   ],
   "agentes-chat/agentes-chat": [
    null,
@@ -8306,6 +8565,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "agentskills/agentskills": [
@@ -8333,6 +8593,7 @@
    27076,
    27115,
    27148,
+   null,
    null,
    null,
    null,
@@ -8440,7 +8701,8 @@
    76680,
    76770,
    76838,
-   76962
+   76962,
+   77047
   ],
   "alchaincyf/huashu-art-motion": [
    null,
@@ -8507,7 +8769,8 @@
    null,
    null,
    8997,
-   9021
+   9021,
+   9056
   ],
   "alchaincyf/huashu-bird-sticker": [
    null,
@@ -8531,6 +8794,7 @@
    676,
    703,
    706,
+   null,
    null,
    null,
    null,
@@ -8641,7 +8905,8 @@
    null,
    32664,
    32703,
-   32746
+   32746,
+   32807
   ],
   "alchaincyf/huashu-motion": [
    696,
@@ -8676,6 +8941,7 @@
    2793,
    2853,
    2878,
+   null,
    null,
    null,
    null,
@@ -8775,7 +9041,8 @@
    null,
    40962,
    41013,
-   41091
+   41091,
+   41178
   ],
   "alexeyw/lot-map": [
    null,
@@ -8813,6 +9080,7 @@
    1025,
    1054,
    1106,
+   null,
    null,
    null,
    null,
@@ -8909,7 +9177,8 @@
    59703,
    59767,
    60008,
-   60384
+   60384,
+   60858
   ],
   "alirezarezvani/claude-skills": [
    null,
@@ -8976,6 +9245,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "amontlabs/lcu": [
@@ -8985,6 +9255,7 @@
    2033,
    2091,
    2179,
+   null,
    null,
    null,
    null,
@@ -9110,6 +9381,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "andyhuo520/digital-human-koubo": [
@@ -9177,6 +9449,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "anomalyco/opencode": [
@@ -9191,6 +9464,7 @@
    221957,
    222380,
    222762,
+   null,
    null,
    null,
    null,
@@ -9311,6 +9585,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "anthropics/claude-code": [
@@ -9378,7 +9653,8 @@
    159899,
    160040,
    160147,
-   160253
+   160253,
+   160346
   ],
   "anthropics/claude-code-action": [
    9567,
@@ -9445,7 +9721,8 @@
    10393,
    10406,
    10410,
-   10413
+   10413,
+   10423
   ],
   "anthropics/claude-plugins-official": [
    42997,
@@ -9512,7 +9789,8 @@
    50309,
    50382,
    50441,
-   50512
+   50512,
+   50561
   ],
   "anthropics/claude-quickstarts": [
    null,
@@ -9543,6 +9821,7 @@
    null,
    20873,
    20984,
+   null,
    null,
    null,
    null,
@@ -9646,7 +9925,76 @@
    null,
    null,
    null,
+   null,
    null
+  ],
+  "anthropics/crypto-notes": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   2399
   ],
   "anthropics/formal-math": [
    null,
@@ -9701,6 +10049,7 @@
    2254,
    2331,
    2408,
+   null,
    null,
    null,
    null,
@@ -9780,6 +10129,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "anthropics/oss-scanner": [
@@ -9794,6 +10144,7 @@
    1576,
    1598,
    1618,
+   null,
    null,
    null,
    null,
@@ -9914,7 +10265,76 @@
    25680,
    29917,
    31544,
-   32440
+   32440,
+   32959
+  ],
+  "anthropics/sandbox-runtime": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   8374
   ],
   "anthropics/skills": [
    182093,
@@ -9981,7 +10401,8 @@
    210244,
    210606,
    210946,
-   211312
+   211312,
+   211900
   ],
   "ardeyouxipianyi/workbuddy2api-hub": [
    null,
@@ -9990,6 +10411,7 @@
    null,
    null,
    2828,
+   null,
    null,
    null,
    null,
@@ -10115,7 +10537,8 @@
    74955,
    75005,
    75059,
-   75106
+   75106,
+   75233
   ],
   "aws/agent-toolkit-for-aws": [
    null,
@@ -10125,6 +10548,7 @@
    null,
    null,
    3117,
+   null,
    null,
    null,
    null,
@@ -10249,6 +10673,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "beenuar/AiSOC": [
@@ -10316,7 +10741,76 @@
    null,
    null,
    null,
+   null,
    null
+  ],
+  "binkljinokef/hyperframes": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   741
   ],
   "blader/humanizer": [
    58283,
@@ -10383,7 +10877,8 @@
    82896,
    83294,
    83599,
-   83909
+   83909,
+   84201
   ],
   "bookwjitchieni1986/blender-ai-mcp-addon": [
    null,
@@ -10422,6 +10917,7 @@
    1797,
    2442,
    2748,
+   null,
    null,
    null,
    null,
@@ -10517,6 +11013,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "browser-use/browser-harness": [
@@ -10584,6 +11081,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "calesthio/OpenMontage": [
@@ -10608,6 +11106,7 @@
    77175,
    77702,
    78280,
+   null,
    null,
    null,
    null,
@@ -10718,7 +11217,8 @@
    89699,
    89923,
    90117,
-   90302
+   90302,
+   90501
   ],
   "caru-ini/stack-diagram": [
    null,
@@ -10765,6 +11265,7 @@
    2987,
    3000,
    3020,
+   null,
    null,
    null,
    null,
@@ -10852,7 +11353,8 @@
    83226,
    83424,
    83620,
-   83794
+   83794,
+   83928
   ],
   "ccch1mneyyy/dsh-Go": [
    null,
@@ -10919,7 +11421,8 @@
    null,
    null,
    70438,
-   71766
+   71766,
+   75408
   ],
   "ccch1mneyyy/dsh-TUI": [
    4856,
@@ -10949,6 +11452,7 @@
    7529,
    7596,
    7670,
+   null,
    null,
    null,
    null,
@@ -11053,6 +11557,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "cheaper-inference/OmniRoute": [
@@ -11120,7 +11625,8 @@
    95284,
    95499,
    95720,
-   95939
+   95939,
+   96173
   ],
   "chenhg5/cc-connect": [
    15995,
@@ -11128,6 +11634,7 @@
    16009,
    null,
    16047,
+   null,
    null,
    null,
    null,
@@ -11254,7 +11761,8 @@
    28890,
    29125,
    29336,
-   29508
+   29508,
+   29665
   ],
   "claude-code-best/claude-code": [
    null,
@@ -11314,6 +11822,7 @@
    23667,
    23680,
    23690,
+   null,
    null,
    null,
    null,
@@ -11388,7 +11897,8 @@
    4360,
    4951,
    5151,
-   5217
+   5217,
+   5372
   ],
   "cloudflare/security-audit-skill": [
    null,
@@ -11455,6 +11965,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "cobusgreyling/loop-engineering": [
@@ -11471,6 +11982,7 @@
    11654,
    11665,
    11671,
+   null,
    null,
    null,
    null,
@@ -11589,7 +12101,8 @@
    71610,
    71621,
    71627,
-   71634
+   71634,
+   71630
   ],
   "colbymchenry/codegraph": [
    74416,
@@ -11656,7 +12169,8 @@
    null,
    null,
    null,
-   80980
+   80980,
+   81049
   ],
   "coreyhaines31/marketingskills": [
    55443,
@@ -11723,7 +12237,8 @@
    67448,
    67647,
    67859,
-   68125
+   68125,
+   68309
   ],
   "cursor/plugins": [
    12910,
@@ -11790,6 +12305,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "cutetailbud/ff-ruyijs": [
@@ -11818,6 +12334,7 @@
    1199,
    1205,
    1214,
+   null,
    null,
    null,
    null,
@@ -11924,6 +12441,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "danielwh2/ply2d": [
@@ -11991,6 +12509,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "danielwh2/sprite-stacking": [
@@ -12052,6 +12571,7 @@
    2347,
    2502,
    2552,
+   null,
    null,
    null,
    null,
@@ -12125,6 +12645,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "davila7/claude-code-templates": [
@@ -12135,6 +12656,7 @@
    32842,
    32856,
    32876,
+   null,
    null,
    null,
    null,
@@ -12259,12 +12781,14 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "diegosouzapw/OmniRoute": [
    78285,
    78554,
    78969,
+   null,
    null,
    null,
    null,
@@ -12393,6 +12917,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "dominikmartn/harp": [
@@ -12407,6 +12932,7 @@
    656,
    676,
    685,
+   null,
    null,
    null,
    null,
@@ -12527,7 +13053,8 @@
    4410,
    5098,
    5415,
-   5827
+   5827,
+   6182
   ],
   "doorlessai/stickman-video-director": [
    null,
@@ -12594,6 +13121,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "dzhng/jevgrep": [
@@ -12605,6 +13133,7 @@
    2879,
    2892,
    2901,
+   null,
    null,
    null,
    null,
@@ -12728,12 +13257,14 @@
    null,
    null,
    128551,
-   128984
+   128984,
+   129404
   ],
   "edenfunf/reelmimic": [
    3648,
    3662,
    1867,
+   null,
    null,
    null,
    null,
@@ -12862,6 +13393,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "elementalsouls/Claude-BugHunter": [
@@ -12929,7 +13461,8 @@
    39942,
    40197,
    40410,
-   40609
+   40609,
+   40769
   ],
   "elvarofficial/teardown": [
    null,
@@ -12996,6 +13529,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "emanuele-em/kanzo": [
@@ -13021,6 +13555,7 @@
    1068,
    1101,
    1120,
+   null,
    null,
    null,
    null,
@@ -13130,7 +13665,8 @@
    67010,
    67227,
    67458,
-   67721
+   67721,
+   null
   ],
   "erkamyaman/rea-games": [
    null,
@@ -13178,6 +13714,7 @@
    null,
    612,
    644,
+   null,
    null,
    null,
    null,
@@ -13264,7 +13801,8 @@
    17741,
    17906,
    18066,
-   18181
+   18181,
+   18288
   ],
   "erkamyaman/safe-anything": [
    null,
@@ -13314,6 +13852,7 @@
    967,
    993,
    1008,
+   null,
    null,
    null,
    null,
@@ -13398,7 +13937,8 @@
    2340,
    2462,
    2534,
-   2606
+   2606,
+   2680
   ],
   "erkamyaman/unslop-anything": [
    null,
@@ -13465,7 +14005,8 @@
    4720,
    4992,
    5092,
-   5160
+   5160,
+   5200
   ],
   "ersinkoc/phonebox": [
    null,
@@ -13532,11 +14073,13 @@
    18678,
    18976,
    19245,
-   19434
+   19434,
+   19628
   ],
   "eternityspring/shuohao-skills": [
    4794,
    4824,
+   null,
    null,
    null,
    null,
@@ -13666,6 +14209,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "expo/skills": [
@@ -13682,6 +14226,7 @@
    3582,
    null,
    3897,
+   null,
    null,
    null,
    null,
@@ -13800,11 +14345,13 @@
    162763,
    163010,
    163253,
-   163523
+   163523,
+   163793
   ],
   "feder-cr/invisible_playwright_mcp": [
    2773,
    2771,
+   null,
    null,
    null,
    null,
@@ -13934,6 +14481,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "figma/mcp-server-guide": [
@@ -13991,6 +14539,7 @@
    2545,
    2587,
    2623,
+   null,
    null,
    null,
    null,
@@ -14068,6 +14617,7 @@
    849,
    null,
    null,
+   null,
    null
   ],
   "forcedotcom/sf-skills": [
@@ -14135,12 +14685,14 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "franzenzenhofer/big-arrow-on-the-screen": [
    784,
    788,
    794,
+   null,
    null,
    null,
    null,
@@ -14269,6 +14821,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "garrytan/gstack": [
@@ -14336,7 +14889,8 @@
    145150,
    145300,
    145441,
-   145565
+   145565,
+   145686
   ],
   "gary23w/f-ck_data_brokers": [
    null,
@@ -14403,7 +14957,8 @@
    11021,
    11242,
    11395,
-   11549
+   11549,
+   11720
   ],
   "gastownhall/beads": [
    28007,
@@ -14414,6 +14969,7 @@
    28153,
    28181,
    28208,
+   null,
    null,
    null,
    null,
@@ -14537,10 +15093,12 @@
    15512,
    15615,
    15707,
-   15792
+   15792,
+   15873
   ],
   "getagentseal/codeburn": [
    11517,
+   null,
    null,
    null,
    null,
@@ -14671,6 +15229,7 @@
    null,
    881,
    null,
+   null,
    null
   ],
   "github/awesome-copilot": [
@@ -14696,6 +15255,7 @@
    null,
    null,
    40936,
+   null,
    null,
    null,
    null,
@@ -14805,7 +15365,76 @@
    null,
    null,
    null,
+   null,
    null
+  ],
+  "google-gemini/demolab": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   9411
   ],
   "google-gemini/gemini-cli": [
    107449,
@@ -14872,7 +15501,8 @@
    110144,
    110164,
    110195,
-   110207
+   110207,
+   110235
   ],
   "google-gemini/gemini-skills": [
    null,
@@ -14939,7 +15569,8 @@
    7437,
    7626,
    7766,
-   7888
+   7888,
+   8057
   ],
   "google-labs-code/stitch-skills": [
    null,
@@ -14992,6 +15623,7 @@
    16735,
    16989,
    17242,
+   null,
    null,
    null,
    null,
@@ -15073,7 +15705,8 @@
    27764,
    27850,
    27981,
-   28092
+   28092,
+   28200
   ],
   "google/skills": [
    null,
@@ -15140,7 +15773,8 @@
    null,
    null,
    26747,
-   null
+   null,
+   27456
   ],
   "googleworkspace/cli": [
    null,
@@ -15207,6 +15841,7 @@
    32849,
    32860,
    null,
+   null,
    null
   ],
   "haydenschmitty/floorplan": [
@@ -15249,6 +15884,7 @@
    6497,
    6718,
    6870,
+   null,
    null,
    null,
    null,
@@ -15341,7 +15977,8 @@
    82393,
    82435,
    82477,
-   82517
+   82517,
+   82556
   ],
   "hejingzhouai/geminidock": [
    null,
@@ -15408,6 +16045,7 @@
    934,
    956,
    null,
+   null,
    null
   ],
   "herdrdev/herdr": [
@@ -15465,6 +16103,7 @@
    55052,
    55183,
    55250,
+   null,
    null,
    null,
    null,
@@ -15542,7 +16181,8 @@
    60436,
    60498,
    60559,
-   60630
+   60630,
+   60694
   ],
   "heygen-com/hyperframes": [
    null,
@@ -15609,7 +16249,8 @@
    111040,
    111613,
    112217,
-   112908
+   112908,
+   113433
   ],
   "hitkeeen/blender-ai-mcp-addon": [
    null,
@@ -15642,6 +16283,7 @@
    null,
    1167,
    2261,
+   null,
    null,
    null,
    null,
@@ -15743,6 +16385,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "huaxialucaicaizi/ai-startup-skills": [
@@ -15761,6 +16404,7 @@
    null,
    null,
    906,
+   null,
    null,
    null,
    null,
@@ -15877,6 +16521,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "iOfficeAI/AionUi": [
@@ -15889,6 +16534,7 @@
    33747,
    33761,
    33800,
+   null,
    null,
    null,
    null,
@@ -16011,7 +16657,8 @@
    34181,
    null,
    34219,
-   34286
+   34286,
+   34311
   ],
   "img2threejs/img2threejs": [
    18412,
@@ -16078,7 +16725,8 @@
    23480,
    23547,
    23575,
-   23611
+   23611,
+   23738
   ],
   "jackwener/OpenCLI": [
    null,
@@ -16145,7 +16793,8 @@
    33654,
    33699,
    33729,
-   33754
+   33754,
+   33788
   ],
   "jakubkrehel/skills": [
    null,
@@ -16170,6 +16819,7 @@
    11292,
    11514,
    11730,
+   null,
    null,
    null,
    null,
@@ -16279,6 +16929,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "jarrodwatts/claude-hud": [
@@ -16346,10 +16997,12 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "jatechan/ai-data-extractor": [
    436,
+   null,
    null,
    null,
    null,
@@ -16480,6 +17133,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "juliobsz/skills": [
@@ -16491,6 +17145,7 @@
    913,
    932,
    948,
+   null,
    null,
    null,
    null,
@@ -16614,6 +17269,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "kajisho5/ffmpeg-skill": [
@@ -16681,7 +17337,8 @@
    18127,
    18410,
    18523,
-   18615
+   18615,
+   18675
   ],
   "kalil0321/reverse-api-engineer": [
    null,
@@ -16748,7 +17405,8 @@
    null,
    null,
    7880,
-   8648
+   8648,
+   10035
   ],
   "kaomei/stickman-video-director": [
    null,
@@ -16815,6 +17473,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "kitlangton/scrawl": [
@@ -16826,6 +17485,7 @@
    717,
    728,
    745,
+   null,
    null,
    null,
    null,
@@ -16949,7 +17609,8 @@
    95868,
    95968,
    96041,
-   96100
+   96100,
+   96152
   ],
   "kubai087/kubai-icons": [
    null,
@@ -16979,6 +17640,7 @@
    741,
    789,
    815,
+   null,
    null,
    null,
    null,
@@ -17083,11 +17745,13 @@
    26313,
    null,
    null,
+   null,
    null
   ],
   "larashero3-dotcom/lieflat-charts": [
    6239,
    6268,
+   null,
    null,
    null,
    null,
@@ -17217,7 +17881,8 @@
    24601,
    24656,
    24721,
-   24774
+   24774,
+   24824
   ],
   "lemomo-ai/lemo-opuscar": [
    3447,
@@ -17266,6 +17931,7 @@
    23427,
    24098,
    24862,
+   null,
    null,
    null,
    null,
@@ -17351,7 +18017,8 @@
    19154,
    19164,
    19181,
-   19195
+   19195,
+   null
   ],
   "liebridunin1973/meshmuse": [
    null,
@@ -17411,6 +18078,7 @@
    1438,
    1451,
    1460,
+   null,
    null,
    null,
    null,
@@ -17485,6 +18153,7 @@
    1028,
    1115,
    null,
+   null,
    null
   ],
   "luongnv89/claude-howto": [
@@ -17552,7 +18221,8 @@
    null,
    48086,
    48092,
-   48104
+   48104,
+   48116
   ],
   "lymvista/DeskDive": [
    null,
@@ -17619,7 +18289,8 @@
    null,
    null,
    null,
-   5863
+   5863,
+   6140
   ],
   "makecindy/cindy": [
    null,
@@ -17649,6 +18320,7 @@
    9849,
    9962,
    10068,
+   null,
    null,
    null,
    null,
@@ -17753,6 +18425,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "maobao-ai/banana3-25d-parallax": [
@@ -17820,7 +18493,8 @@
    1372,
    1385,
    1390,
-   1399
+   1399,
+   null
   ],
   "marclou/mailcheap": [
    1240,
@@ -17835,6 +18509,7 @@
    1521,
    1538,
    1558,
+   null,
    null,
    null,
    null,
@@ -17954,7 +18629,8 @@
    353839,
    354724,
    355471,
-   356233
+   356233,
+   356939
   ],
   "mdiri-ai/SoduWork": [
    null,
@@ -18021,7 +18697,8 @@
    10437,
    10433,
    10434,
-   10356
+   10356,
+   10361
   ],
   "microsoft/FreeHand": [
    null,
@@ -18073,6 +18750,7 @@
    1751,
    2571,
    3664,
+   null,
    null,
    null,
    null,
@@ -18155,6 +18833,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "microsoft/TokenEconomizer": [
@@ -18222,7 +18901,8 @@
    9537,
    9577,
    9633,
-   9666
+   9666,
+   9689
   ],
   "microsoft/playwright-mcp": [
    38355,
@@ -18289,7 +18969,8 @@
    41275,
    41318,
    41345,
-   41387
+   41387,
+   41434
   ],
   "milind-soni/OpenMausBot": [
    5154,
@@ -18356,7 +19037,8 @@
    32963,
    33030,
    33122,
-   33206
+   33206,
+   33259
   ],
   "miqdadbadjuber/anti-slop": [
    6481,
@@ -18423,6 +19105,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "mjmirza/app-store-compliance": [
@@ -18474,6 +19157,7 @@
    11100,
    null,
    11254,
+   null,
    null,
    null,
    null,
@@ -18557,7 +19241,8 @@
    43233,
    43702,
    43939,
-   44153
+   44153,
+   44337
   ],
   "mocasus/unprompted": [
    null,
@@ -18610,6 +19295,7 @@
    684,
    701,
    715,
+   null,
    null,
    null,
    null,
@@ -18691,7 +19377,8 @@
    93039,
    93067,
    93095,
-   93133
+   93133,
+   93152
   ],
   "morganlinton/BeautifulRust": [
    null,
@@ -18758,6 +19445,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "morluto/awesome-reverse-engineering": [
@@ -18769,6 +19457,7 @@
    1162,
    1202,
    1231,
+   null,
    null,
    null,
    null,
@@ -18892,7 +19581,8 @@
    505659,
    506892,
    507921,
-   508970
+   508970,
+   509932
   ],
   "mukul975/Anthropic-Cybersecurity-Skills": [
    null,
@@ -18953,6 +19643,7 @@
    37533,
    37633,
    37648,
+   null,
    null,
    null,
    null,
@@ -19026,7 +19717,8 @@
    242227,
    242468,
    242697,
-   242889
+   242889,
+   243037
   ],
   "multica-ai/multica": [
    null,
@@ -19093,7 +19785,8 @@
    61061,
    61217,
    61361,
-   61528
+   61528,
+   61665
   ],
   "mvanhorn/last30days-skill": [
    64704,
@@ -19160,7 +19853,8 @@
    86185,
    86533,
    86825,
-   87111
+   87111,
+   87371
   ],
   "n8n-io/n8n": [
    207981,
@@ -19172,6 +19866,7 @@
    208500,
    208587,
    208674,
+   null,
    null,
    null,
    null,
@@ -19294,6 +19989,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "nano-muse/nanoMuse": [
@@ -19308,6 +20004,7 @@
    2643,
    2727,
    2808,
+   null,
    null,
    null,
    null,
@@ -19428,6 +20125,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "nateherkai/roast-room": [
@@ -19440,6 +20138,7 @@
    1110,
    1182,
    1235,
+   null,
    null,
    null,
    null,
@@ -19562,7 +20261,8 @@
    166068,
    166508,
    167364,
-   168569
+   168569,
+   170073
   ],
   "nexu-io/open-design": [
    102342,
@@ -19629,7 +20329,8 @@
    112915,
    113044,
    113136,
-   113283
+   113283,
+   113440
   ],
   "nexu-io/opengame": [
    null,
@@ -19696,7 +20397,8 @@
    7326,
    7400,
    7476,
-   7544
+   7544,
+   7640
   ],
   "nexu-io/openmotion": [
    null,
@@ -19756,6 +20458,7 @@
    19762,
    19862,
    20028,
+   null,
    null,
    null,
    null,
@@ -19830,12 +20533,14 @@
    1785,
    2017,
    2217,
-   2359
+   2359,
+   2464
   ],
   "nidhinjs/prompt-master": [
    14622,
    14651,
    14690,
+   null,
    null,
    null,
    null,
@@ -19964,6 +20669,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "nykooi1/vibe-wise": [
@@ -19978,6 +20684,7 @@
    3982,
    3994,
    4023,
+   null,
    null,
    null,
    null,
@@ -20098,7 +20805,8 @@
    341325,
    341885,
    342389,
-   342919
+   342919,
+   343335
   ],
   "obsidianmd/obsidian-skills": [
    null,
@@ -20165,6 +20873,7 @@
    59444,
    null,
    null,
+   null,
    null
   ],
   "oil-oil/oil-ui": [
@@ -20182,6 +20891,7 @@
    2497,
    2530,
    2554,
+   null,
    null,
    null,
    null,
@@ -20299,6 +21009,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "omnigent-ai/omnigent": [
@@ -20312,6 +21023,7 @@
    11044,
    11068,
    11089,
+   null,
    null,
    null,
    null,
@@ -20433,6 +21145,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "op7418/guizang-ppt-skill": [
@@ -20500,6 +21213,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "open-gsd/gsd-core": [
@@ -20510,6 +21224,7 @@
    10783,
    10814,
    10835,
+   null,
    null,
    null,
    null,
@@ -20634,6 +21349,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "openbot-hub/openbot": [
@@ -20701,7 +21417,8 @@
    18392,
    18640,
    18841,
-   19054
+   19054,
+   19258
   ],
   "openfilm/openfilm": [
    1113,
@@ -20768,10 +21485,12 @@
    10989,
    11050,
    11100,
-   11168
+   11168,
+   11249
   ],
   "pacifio/atlas": [
    9622,
+   null,
    null,
    null,
    null,
@@ -20902,6 +21621,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "paperclipai/paperclip": [
@@ -20969,12 +21689,14 @@
    123328,
    123565,
    123760,
-   123961
+   123961,
+   124180
   ],
   "pascalorg/editor": [
    24976,
    24989,
    25011,
+   null,
    null,
    null,
    null,
@@ -21103,6 +21825,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "pbakaus/impeccable": [
@@ -21170,7 +21893,8 @@
    128907,
    129320,
    129761,
-   130186
+   130186,
+   130616
   ],
   "phuryn/pm-skills": [
    27201,
@@ -21201,6 +21925,7 @@
    27932,
    27971,
    27993,
+   null,
    null,
    null,
    null,
@@ -21304,7 +22029,8 @@
    5093,
    5183,
    5232,
-   5289
+   5289,
+   5367
   ],
   "pingdotgg/t3code": [
    null,
@@ -21371,7 +22097,8 @@
    106654,
    107837,
    108861,
-   109910
+   109910,
+   111034
   ],
   "punkpeye/awesome-mcp-servers": [
    null,
@@ -21406,6 +22133,7 @@
    null,
    null,
    98066,
+   null,
    null,
    null,
    null,
@@ -21505,6 +22233,7 @@
    3563,
    null,
    null,
+   null,
    null
   ],
   "qianyiai/kurocat": [
@@ -21547,6 +22276,7 @@
    null,
    null,
    1048,
+   null,
    null,
    null,
    null,
@@ -21639,7 +22369,8 @@
    9039,
    9080,
    9133,
-   9198
+   9198,
+   9232
   ],
   "reacher-z/Awesome-REA": [
    null,
@@ -21706,6 +22437,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "reason-machines/reason-network": [
@@ -21726,6 +22458,7 @@
    1437,
    1479,
    1497,
+   null,
    null,
    null,
    null,
@@ -21840,7 +22573,8 @@
    10267,
    10276,
    10299,
-   10321
+   10321,
+   10340
   ],
   "rossark0/rossark-motion-skill": [
    null,
@@ -21855,6 +22589,7 @@
    null,
    null,
    569,
+   null,
    null,
    null,
    null,
@@ -21974,7 +22709,8 @@
    61040,
    61102,
    61148,
-   61198
+   61198,
+   61255
   ],
   "rtk-ai/rtk": [
    83926,
@@ -22041,7 +22777,8 @@
    90511,
    90664,
    90817,
-   90951
+   90951,
+   91072
   ],
   "rustyardorg/rustyard": [
    null,
@@ -22108,7 +22845,8 @@
    898,
    1097,
    1208,
-   1383
+   1383,
+   1526
   ],
   "ruvnet/RuView": [
    null,
@@ -22175,7 +22913,8 @@
    107876,
    108676,
    109720,
-   110072
+   110072,
+   110379
   ],
   "ruvnet/ruflo": [
    76786,
@@ -22242,7 +22981,8 @@
    84828,
    84897,
    84984,
-   85070
+   85070,
+   85141
   ],
   "sansan0/TrendRadar": [
    63019,
@@ -22309,7 +23049,8 @@
    64558,
    64610,
    64660,
-   64722
+   64722,
+   64761
   ],
   "scenario-labs/skills": [
    null,
@@ -22375,6 +23116,7 @@
    null,
    null,
    5739,
+   null,
    null,
    null
   ],
@@ -22443,7 +23185,8 @@
    74436,
    74867,
    75184,
-   75459
+   75459,
+   75688
   ],
   "shaongitbd/doory": [
    null,
@@ -22470,6 +23213,7 @@
    2558,
    2628,
    2659,
+   null,
    null,
    null,
    null,
@@ -22577,6 +23321,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "sherwinvishesh/clara": [
@@ -22631,6 +23376,7 @@
    974,
    991,
    999,
+   null,
    null,
    null,
    null,
@@ -22711,6 +23457,7 @@
    6466,
    null,
    null,
+   null,
    null
   ],
   "sickn33/agentic-awesome-skills": [
@@ -22778,7 +23525,8 @@
    52762,
    53500,
    54206,
-   54704
+   54704,
+   54918
   ],
   "sidharthrajaram/walle": [
    null,
@@ -22832,6 +23580,7 @@
    null,
    null,
    578,
+   null,
    null,
    null,
    null,
@@ -22912,7 +23661,8 @@
    null,
    7290,
    7303,
-   7330
+   7330,
+   7340
   ],
   "stablyai/orca": [
    97355,
@@ -22979,12 +23729,14 @@
    198853,
    202413,
    205009,
-   207900
+   207900,
+   210855
   ],
   "steipete/CodexBar": [
    22646,
    22663,
    22687,
+   null,
    null,
    null,
    null,
@@ -23113,6 +23865,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "sybil-solutions/inference-optimisation-skill": [
@@ -23180,6 +23933,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "sybil-solutions/skill-distill": [
@@ -23232,6 +23986,7 @@
    1177,
    1280,
    1321,
+   null,
    null,
    null,
    null,
@@ -23314,6 +24069,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "teng-lin/notebooklm-py": [
@@ -23322,6 +24078,7 @@
    19828,
    19839,
    19852,
+   null,
    null,
    null,
    null,
@@ -23448,7 +24205,8 @@
    123610,
    123747,
    123871,
-   123973
+   123973,
+   124051
   ],
   "tigerless-labs/agent-memory": [
    4356,
@@ -23461,6 +24219,7 @@
    4726,
    4734,
    4738,
+   null,
    null,
    null,
    null,
@@ -23582,6 +24341,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "tirth8205/code-review-graph": [
@@ -23649,12 +24409,14 @@
    33234,
    33254,
    33260,
-   33278
+   33278,
+   33290
   ],
   "titanwings/distilly": [
    25779,
    25800,
    25832,
+   null,
    null,
    null,
    null,
@@ -23783,6 +24545,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "toppatronweave/GitHub-Copilot-app": [
@@ -23814,6 +24577,7 @@
    null,
    null,
    665,
+   null,
    null,
    null,
    null,
@@ -23917,6 +24681,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "trackersnailgrip/GitHub-Copilot-app": [
@@ -23948,6 +24713,7 @@
    null,
    null,
    666,
+   null,
    null,
    null,
    null,
@@ -24051,6 +24817,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "trailhq/Trail-Code": [
@@ -24081,6 +24848,7 @@
    11214,
    11232,
    11256,
+   null,
    null,
    null,
    null,
@@ -24185,7 +24953,8 @@
    16150,
    16163,
    16174,
-   16182
+   16182,
+   16187
   ],
   "tt-a1i/archify": [
    85603,
@@ -24252,11 +25021,13 @@
    112728,
    113055,
    113420,
-   113708
+   113708,
+   113912
   ],
   "tw93/Kami": [
    12000,
    12004,
+   null,
    null,
    null,
    null,
@@ -24386,6 +25157,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "upstash/context7": [
@@ -24453,11 +25225,13 @@
    66739,
    66789,
    66831,
-   66880
+   66880,
+   66925
   ],
   "vinzdg/codenotch": [
    2861,
    2865,
+   null,
    null,
    null,
    null,
@@ -24587,7 +25361,8 @@
    40633,
    40692,
    40731,
-   40795
+   40795,
+   40855
   ],
   "voyager-so/vork": [
    null,
@@ -24654,6 +25429,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "wanshuiyin/Auto-claude-code-research-in-sleep": [
@@ -24667,6 +25443,7 @@
    18060,
    18117,
    18174,
+   null,
    null,
    null,
    null,
@@ -24788,6 +25565,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "web-casa/divemakeup": [
@@ -24855,7 +25633,8 @@
    1181,
    1287,
    1343,
-   1392
+   1392,
+   1438
   ],
   "wshobson/agents": [
    41067,
@@ -24922,10 +25701,12 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "x1xhlol/system-prompts-and-models-of-ai-tools": [
    144089,
+   null,
    null,
    null,
    null,
@@ -25056,6 +25837,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "xerj-org/xerj": [
@@ -25123,7 +25905,76 @@
    27905,
    28023,
    28031,
-   28039
+   28039,
+   27996
+  ],
+  "xingrui7878-crypto/LokoSpace-AI-Desktop": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   836
   ],
   "xsser/agx": [
    null,
@@ -25187,6 +26038,7 @@
    740,
    757,
    768,
+   null,
    null,
    null,
    null,
@@ -25257,7 +26109,8 @@
    849,
    879,
    1018,
-   1075
+   1075,
+   1138
   ],
   "xzx34/PaperDraw": [
    null,
@@ -25324,11 +26177,13 @@
    991,
    1051,
    1091,
-   1142
+   1142,
+   1164
   ],
   "yetone/cumora": [
    3996,
    4000,
+   null,
    null,
    null,
    null,
@@ -25458,7 +26313,8 @@
    50723,
    51089,
    51348,
-   51640
+   51640,
+   51974
   ],
   "zhanghao123vip/ai-manju-skills": [
    null,
@@ -25482,6 +26338,7 @@
    null,
    606,
    618,
+   null,
    null,
    null,
    null,
@@ -25592,7 +26449,8 @@
    46626,
    46687,
    46718,
-   46736
+   46736,
+   46780
   ],
   "zhouxiaoka/autoclip": [
    null,
@@ -25659,6 +26517,7 @@
    null,
    null,
    null,
+   null,
    null
   ],
   "zhuyansen/new-term-radar": [
@@ -25681,6 +26540,7 @@
    2071,
    2100,
    2114,
+   null,
    null,
    null,
    null,
