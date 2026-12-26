@@ -140,7 +140,7 @@
    "checked_files": 15
   },
   "Gathin23/cleanyourtv": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -217,7 +217,7 @@
    "checked_files": 28
   },
   "Leonxlnx/taste-skill": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 17,
    "script_files": 515,
    "hook_configs": [],
@@ -275,7 +275,7 @@
    "checked_files": 1
   },
   "NousResearch/hermes-agent": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 185,
    "script_files": 243,
    "hook_configs": [],
@@ -526,7 +526,7 @@
    "checked_files": 40
   },
   "anthropics/claude-code": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [
@@ -568,7 +568,7 @@
    "checked_files": 0
   },
   "anthropics/claude-plugins-official": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 62,
    "script_files": 27,
    "hook_configs": [
@@ -644,7 +644,7 @@
    "checked_files": 40
   },
   "anthropics/rattle": {
-   "audited_at": "2026-12-19T00:32:46Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -714,7 +714,7 @@
    "checked_files": 20
   },
   "cloudflare/security-audit-skill": {
-   "audited_at": "2026-12-19T00:32:46Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 2,
    "script_files": 3,
    "hook_configs": [],
@@ -747,7 +747,7 @@
    "checked_files": 18
   },
   "erkamyaman/rust-anything": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 3,
    "script_files": 0,
    "hook_configs": [],
@@ -773,9 +773,9 @@
    "checked_files": 3
   },
   "garrytan/gstack": {
-   "audited_at": "2026-12-25T01:22:21Z",
-   "skill_files": 80,
-   "script_files": 502,
+   "audited_at": "2026-12-26T01:13:32Z",
+   "skill_files": 79,
+   "script_files": 501,
    "hook_configs": [
     "plugins/gstack/hooks/hooks.json"
    ],
@@ -928,7 +928,7 @@
    "checked_files": 40
   },
   "hesreallyhim/awesome-claude-code": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -978,7 +978,7 @@
    "checked_files": 13
   },
   "lymvista/DeskDive": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 1,
    "script_files": 0,
    "hook_configs": [],
@@ -1033,7 +1033,7 @@
    "checked_files": 40
   },
   "microsoft/playwright-mcp": {
-   "audited_at": "2026-12-24T01:30:28Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -1048,7 +1048,7 @@
    "checked_files": 0
   },
   "modelcontextprotocol/servers": {
-   "audited_at": "2026-12-22T02:41:39Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 11,
    "script_files": 0,
    "hook_configs": [
@@ -1089,7 +1089,7 @@
    "checked_files": 11
   },
   "morluto/rea": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 8,
    "script_files": 0,
    "hook_configs": [],
@@ -1124,9 +1124,9 @@
    "checked_files": 1
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 13,
-   "script_files": 109,
+   "script_files": 111,
    "hook_configs": [
     "stack/.claude/settings.json"
    ],
@@ -1161,7 +1161,7 @@
    "checked_files": 13
   },
   "nexu-io/open-design": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 566,
    "script_files": 234,
    "hook_configs": [],
@@ -1205,7 +1205,7 @@
    "checked_files": 40
   },
   "obra/superpowers": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 15,
    "script_files": 6,
    "hook_configs": [
@@ -1232,7 +1232,7 @@
    "checked_files": 15
   },
   "stablyai/orca": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 12,
    "script_files": 0,
    "hook_configs": [
@@ -1270,7 +1270,7 @@
    "checked_files": 0
   },
   "tt-a1i/archify": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 6,
    "script_files": 588,
    "hook_configs": [],
@@ -1288,7 +1288,7 @@
    "checked_files": 6
   },
   "yetone/magpie": {
-   "audited_at": "2026-12-25T01:22:21Z",
+   "audited_at": "2026-12-26T01:13:32Z",
    "skill_files": 30,
    "script_files": 3,
    "hook_configs": [
@@ -1330,6 +1330,6 @@
    "checked_files": 30
   }
  },
- "updated_at": "2026-12-25T01:22:21Z",
+ "updated_at": "2026-12-26T01:13:32Z",
  "note": "규칙 기반 신호일 뿐 — 신호가 없어도 안전이 보장되지 않는다. 원문은 저장하지 않음."
 }
