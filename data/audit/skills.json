@@ -16,21 +16,23 @@
    "checked_files": 0
   },
   "1jehuang/jcode": {
-   "audited_at": "2026-12-21T00:24:52Z",
-   "skill_files": 1,
+   "audited_at": "2026-12-28T01:12:01Z",
+   "skill_files": 2,
    "script_files": 0,
    "hook_configs": [],
    "mcp_configs": [],
    "flags": {
     "network": [],
-    "credentials": [],
+    "credentials": [
+     "tools/private-firefox/skills/private-checkout/SKILL.md"
+    ],
     "shell": [
      ".jcode/skills/optimization/SKILL.md"
     ],
     "injection": []
    },
    "tree_truncated": false,
-   "checked_files": 1
+   "checked_files": 2
   },
   "BerriAI/litellm": {
    "audited_at": "2026-12-25T01:22:21Z",
@@ -72,48 +74,6 @@
    "tree_truncated": false,
    "checked_files": 40
   },
-  "CopilotKit/OpenBot": {
-   "audited_at": "2026-12-21T00:24:52Z",
-   "skill_files": 34,
-   "script_files": 6,
-   "hook_configs": [],
-   "mcp_configs": [],
-   "flags": {
-    "network": [
-     ".claude/skills/better-typography/SKILL.md",
-     ".claude/skills/openbot-data-access/SKILL.md"
-    ],
-    "credentials": [
-     ".claude/skills/better-accessibility/SKILL.md",
-     ".claude/skills/better-writing/SKILL.md",
-     ".claude/skills/impeccable/SKILL.md",
-     ".claude/skills/openbot-copy/SKILL.md",
-     ".claude/skills/openbot-data-access/SKILL.md",
-     ".claude/skills/openbot-screen-layout/SKILL.md",
-     ".claude/skills/pick-ui-library/SKILL.md",
-     "Tauri-signing-SKILL.md"
-    ],
-    "shell": [
-     ".claude/skills/better-writing/SKILL.md",
-     ".claude/skills/interface-review/SKILL.md",
-     ".claude/skills/write-swift/SKILL.md",
-     "Tauri-signing-SKILL.md"
-    ],
-    "injection": [
-     ".claude/skills/better-accessibility/SKILL.md",
-     ".claude/skills/break-ui/SKILL.md",
-     ".claude/skills/choreograph/SKILL.md",
-     ".claude/skills/emil-design-eng/SKILL.md",
-     ".claude/skills/find-animation-opportunities/SKILL.md",
-     ".claude/skills/improve-animations/SKILL.md",
-     ".claude/skills/openbot-screen-layout/SKILL.md",
-     ".claude/skills/remove-animations/SKILL.md",
-     "Tauri-signing-SKILL.md"
-    ]
-   },
-   "tree_truncated": false,
-   "checked_files": 34
-  },
   "DietrichGebert/ponytail": {
    "audited_at": "2026-12-23T01:25:46Z",
    "skill_files": 15,
@@ -140,7 +100,7 @@
    "checked_files": 15
   },
   "Gathin23/cleanyourtv": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -155,9 +115,9 @@
    "checked_files": 0
   },
   "Graphify-Labs/graphify": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 3,
-   "script_files": 113,
+   "script_files": 115,
    "hook_configs": [
     "hooks/hooks.json"
    ],
@@ -217,7 +177,7 @@
    "checked_files": 28
   },
   "Leonxlnx/taste-skill": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 17,
    "script_files": 515,
    "hook_configs": [],
@@ -275,7 +235,7 @@
    "checked_files": 1
   },
   "NousResearch/hermes-agent": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 185,
    "script_files": 243,
    "hook_configs": [],
@@ -354,6 +314,105 @@
    "tree_truncated": false,
    "checked_files": 1
   },
+  "SnailSploit/Claude-Red": {
+   "audited_at": "2026-12-28T01:12:01Z",
+   "skill_files": 79,
+   "script_files": 0,
+   "hook_configs": [],
+   "mcp_configs": [],
+   "flags": {
+    "network": [
+     "Skills/api/offensive-api-abuse/SKILL.md",
+     "Skills/api/offensive-api-security/SKILL.md",
+     "Skills/auth/offensive-jwt/SKILL.md",
+     "Skills/cicd/offensive-cicd-pipeline/SKILL.md",
+     "Skills/cicd/offensive-cicd-secrets/SKILL.md",
+     "Skills/cloud/offensive-cloud/SKILL.md",
+     "Skills/container/offensive-container-escape/SKILL.md",
+     "Skills/container/offensive-k8s-attacks/SKILL.md",
+     "Skills/crypto/offensive-crypto-attacks/SKILL.md",
+     "Skills/crypto/offensive-tls-attacks/SKILL.md",
+     "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+     "Skills/exploit-dev/offensive-exploit-dev-course/SKILL.md",
+     "Skills/forensics/offensive-anti-forensics/SKILL.md",
+     "Skills/forensics/offensive-c2-frameworks/SKILL.md",
+     "Skills/fuzzing/offensive-bug-identification/SKILL.md",
+     "Skills/fuzzing/offensive-fuzzing-course/SKILL.md",
+     "Skills/infrastructure/offensive-advanced-redteam/SKILL.md",
+     "Skills/infrastructure/offensive-edr-evasion/SKILL.md",
+     "Skills/infrastructure/offensive-initial-access/SKILL.md",
+     "Skills/infrastructure/offensive-windows-boundaries/SKILL.md"
+    ],
+    "credentials": [
+     "Skills/active-directory/offensive-active-directory/SKILL.md",
+     "Skills/active-directory/offensive-netexec/SKILL.md",
+     "Skills/ai/offensive-ai-security/SKILL.md",
+     "Skills/api/offensive-api-abuse/SKILL.md",
+     "Skills/api/offensive-api-security/SKILL.md",
+     "Skills/auth/offensive-jwt/SKILL.md",
+     "Skills/auth/offensive-oauth/SKILL.md",
+     "Skills/cicd/offensive-cicd-pipeline/SKILL.md",
+     "Skills/cicd/offensive-cicd-secrets/SKILL.md",
+     "Skills/cloud/offensive-cloud/SKILL.md",
+     "Skills/container/offensive-container-escape/SKILL.md",
+     "Skills/container/offensive-k8s-attacks/SKILL.md",
+     "Skills/crypto/offensive-crypto-attacks/SKILL.md",
+     "Skills/crypto/offensive-tls-attacks/SKILL.md",
+     "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+     "Skills/exploit-dev/offensive-exploit-dev-course/SKILL.md",
+     "Skills/exploit-dev/offensive-mitigations/SKILL.md",
+     "Skills/exploit-dev/offensive-toctou/SKILL.md",
+     "Skills/forensics/offensive-anti-forensics/SKILL.md",
+     "Skills/forensics/offensive-c2-frameworks/SKILL.md"
+    ],
+    "shell": [
+     "Skills/active-directory/offensive-active-directory/SKILL.md",
+     "Skills/active-directory/offensive-netexec/SKILL.md",
+     "Skills/ai/offensive-ai-security/SKILL.md",
+     "Skills/api/offensive-api-abuse/SKILL.md",
+     "Skills/api/offensive-api-security/SKILL.md",
+     "Skills/auth/offensive-jwt/SKILL.md",
+     "Skills/cicd/offensive-cicd-pipeline/SKILL.md",
+     "Skills/cicd/offensive-cicd-secrets/SKILL.md",
+     "Skills/cloud/offensive-cloud/SKILL.md",
+     "Skills/container/offensive-container-escape/SKILL.md",
+     "Skills/container/offensive-k8s-attacks/SKILL.md",
+     "Skills/crypto/offensive-crypto-attacks/SKILL.md",
+     "Skills/crypto/offensive-tls-attacks/SKILL.md",
+     "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+     "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+     "Skills/exploit-dev/offensive-exploit-dev-course/SKILL.md",
+     "Skills/exploit-dev/offensive-exploit-development/SKILL.md",
+     "Skills/exploit-dev/offensive-mitigations/SKILL.md",
+     "Skills/exploit-dev/offensive-toctou/SKILL.md",
+     "Skills/forensics/offensive-anti-forensics/SKILL.md"
+    ],
+    "injection": [
+     "Skills/ai/offensive-ai-security/SKILL.md",
+     "Skills/api/offensive-api-abuse/SKILL.md",
+     "Skills/api/offensive-api-security/SKILL.md",
+     "Skills/cicd/offensive-cicd-pipeline/SKILL.md",
+     "Skills/cicd/offensive-cicd-secrets/SKILL.md",
+     "Skills/container/offensive-container-escape/SKILL.md",
+     "Skills/container/offensive-k8s-attacks/SKILL.md",
+     "Skills/exploit-dev/offensive-basic-exploitation/SKILL.md",
+     "Skills/exploit-dev/offensive-crash-analysis/SKILL.md",
+     "Skills/exploit-dev/offensive-exploit-dev-course/SKILL.md",
+     "Skills/forensics/offensive-anti-forensics/SKILL.md",
+     "Skills/fuzzing/offensive-bug-identification/SKILL.md",
+     "Skills/fuzzing/offensive-fuzzing-course/SKILL.md",
+     "Skills/fuzzing/offensive-fuzzing/SKILL.md",
+     "Skills/infrastructure/offensive-edr-evasion/SKILL.md",
+     "Skills/infrastructure/offensive-initial-access/SKILL.md",
+     "Skills/infrastructure/offensive-windows-boundaries/SKILL.md",
+     "Skills/infrastructure/offensive-windows-mitigations/SKILL.md",
+     "Skills/iot/offensive-iot/SKILL.md",
+     "Skills/mobile/offensive-mobile/SKILL.md"
+    ]
+   },
+   "tree_truncated": false,
+   "checked_files": 40
+  },
   "VoltAgent/awesome-design-md": {
    "audited_at": "2026-12-27T00:52:09Z",
    "skill_files": 0,
@@ -427,7 +486,7 @@
    "checked_files": 40
   },
   "anthropics/claude-code": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [
@@ -593,7 +652,7 @@
    "checked_files": 20
   },
   "ccch1mneyyy/dsh-Go": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 20,
    "script_files": 22,
    "hook_configs": [],
@@ -648,7 +707,7 @@
    "checked_files": 18
   },
   "erkamyaman/rust-anything": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 3,
    "script_files": 0,
    "hook_configs": [],
@@ -674,9 +733,9 @@
    "checked_files": 3
   },
   "garrytan/gstack": {
-   "audited_at": "2026-12-27T00:52:09Z",
-   "skill_files": 77,
-   "script_files": 482,
+   "audited_at": "2026-12-28T01:12:01Z",
+   "skill_files": 79,
+   "script_files": 489,
    "hook_configs": [
     "plugins/gstack/hooks/hooks.json"
    ],
@@ -690,10 +749,10 @@
      "design-consultation/SKILL.md",
      "design-shotgun/SKILL.md",
      "deslop-shared-libs/SKILL.md",
+     "devex-review/SKILL.md",
      "gstack-upgrade/SKILL.md",
      "ios-qa/SKILL.md",
-     "land-and-deploy/SKILL.md",
-     "make-pdf/SKILL.md"
+     "land-and-deploy/SKILL.md"
     ],
     "credentials": [
      "autoplan/SKILL.md",
@@ -707,6 +766,7 @@
      "complexity-killer/SKILL.md",
      "design-consultation/SKILL.md",
      "design-shotgun/SKILL.md",
+     "devex-review/SKILL.md",
      "digital-twin/SKILL.md",
      "document-generate/SKILL.md",
      "document-release/SKILL.md",
@@ -732,7 +792,7 @@
      "design-motion/SKILL.md",
      "design-shotgun/SKILL.md",
      "design-taste/SKILL.md",
-     "diagram/SKILL.md"
+     "devex-review/SKILL.md"
     ],
     "injection": [
      "benchmark-models/SKILL.md",
@@ -828,7 +888,7 @@
    "checked_files": 40
   },
   "hesreallyhim/awesome-claude-code": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 0,
    "script_files": 0,
    "hook_configs": [],
@@ -878,7 +938,7 @@
    "checked_files": 13
   },
   "lymvista/DeskDive": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 1,
    "script_files": 0,
    "hook_configs": [],
@@ -901,7 +961,7 @@
    "checked_files": 1
   },
   "mattpocock/skills": {
-   "audited_at": "2026-12-24T01:30:28Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 41,
    "script_files": 3,
    "hook_configs": [],
@@ -989,7 +1049,7 @@
    "checked_files": 11
   },
   "morluto/rea": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 8,
    "script_files": 0,
    "hook_configs": [],
@@ -1024,7 +1084,7 @@
    "checked_files": 1
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 13,
    "script_files": 111,
    "hook_configs": [
@@ -1061,7 +1121,7 @@
    "checked_files": 13
   },
   "nexu-io/open-design": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 566,
    "script_files": 234,
    "hook_configs": [],
@@ -1151,7 +1211,7 @@
    "checked_files": 1
   },
   "stablyai/orca": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 12,
    "script_files": 0,
    "hook_configs": [
@@ -1189,9 +1249,9 @@
    "checked_files": 0
   },
   "tt-a1i/archify": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 6,
-   "script_files": 588,
+   "script_files": 615,
    "hook_configs": [],
    "mcp_configs": [],
    "flags": {
@@ -1207,7 +1267,7 @@
    "checked_files": 6
   },
   "yetone/magpie": {
-   "audited_at": "2026-12-27T00:52:09Z",
+   "audited_at": "2026-12-28T01:12:01Z",
    "skill_files": 30,
    "script_files": 3,
    "hook_configs": [
@@ -1249,6 +1309,6 @@
    "checked_files": 30
   }
  },
- "updated_at": "2026-12-27T00:52:09Z",
+ "updated_at": "2026-12-28T01:12:01Z",
  "note": "규칙 기반 신호일 뿐 — 신호가 없어도 안전이 보장되지 않는다. 원문은 저장하지 않음."
 }
